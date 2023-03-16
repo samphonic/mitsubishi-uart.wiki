@@ -17,9 +17,12 @@ All packets have a 5 byte header at the beginning, and a 1 byte checksum at the 
 * [[(0x5B) Extended Connect Request]]
 * [[(0x7B) Extended Connect Response]]
 
-Get and Set commands may the first byte of the payload to specify the type of getting/setting to be done, so packets may partitioned by this byte as well:
+Get and Set commands use the first byte of the payload to specify the type of getting/setting to be done, so packets are partitioned by this byte as well:
 
-* [[(0x41) Set Request]]
+* (0x41) Set Request
+  * [[(0x01) Settings| Set-Settings]]
+  * [[(0x07) ?|Set-07]]
+  * [[(0xA7) ?|Set-A7]]
 * (0x61) Set Response
 * (0x42) Get Request
 * (0x62) Get Response
