@@ -14,16 +14,16 @@ I would absolutely love any sort of informational contributions anyone has to ma
 |4|Payload Size|0x00-0x10|Yes|
 
 ### Packets by Type
-* [[(0x5A) Connect Request|Packet-5A]]
-* [[(0x7A) Connect Response|Packet-7A]]
-* [[(0x5B) Extended Connect Request|Packet-5B]]
-* [[(0x7B) Extended Connect Response|Packet-7B]]
+* [[(0x5A) Connect Request]]
+* [[(0x7A) Connect Response]]
+* [[(0x5B) Extended Connect Request]]
+* [[(0x7B) Extended Connect Response]]
 
 Get and Set commands use the first byte of the payload to specify the type of getting/setting to be done, so packets are partitioned by this byte as well:
 
 * (0x41) Set Request
-  * [[(0x01) Settings| Set Settings]]
-  * [[(0x07) Remote Temperature|Set Remote(xyz)]]
+  * [[(0x01) Settings]]
+  * [[(0x07) Remote Temperature]]
   * [[(0xA7) ?|Set-A7]]
 * (0x61) Set Response
 * (0x42) Get Request
