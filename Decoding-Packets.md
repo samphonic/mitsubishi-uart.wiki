@@ -12,12 +12,12 @@ All packets have a 5 byte header at the beginning, and a 1 byte checksum at the 
 |4|Payload Size|0x00-0x10|Yes|
 
 ### Packets by Type
-[[(0x5A) Connect Request]]
-[[(0x7A) Connect Response]]
-[[(0x5B) Extended Connect Request]]
-[[(0x7B) Extended Connect Response]]
-[[(0x41) Set Request]]
-[[(0x61) Set Response]]
-[[(0x42) Get Request]]
-[[(0x62) Get Response]]
+* [[(0x5A) Connect Request]]
+* [[(0x7A) Connect Response]]
+* [[(0x5B) Extended Connect Request]]
+* [[(0x7B) Extended Connect Response]]
+* [[(0x41) Set Request]]
+* [[(0x61) Set Response]]
+* [[(0x42) Get Request]]
+* [[(0x62) Get Response]]
 
