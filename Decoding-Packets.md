@@ -23,7 +23,7 @@ Get and Set commands use the first byte of the payload to specify the type of ge
 
 * (0x41) Set Request
   * [[(0x01) Settings| Set-Settings]]
-  * [[(0x07) ?|Set-07]]
+  * [[(0x07) Remote Temperature|Set-07]]
   * [[(0xA7) ?|Set-A7]]
 * (0x61) Set Response
 * (0x42) Get Request
