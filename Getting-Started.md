@@ -62,4 +62,10 @@ climate:
 ```
 The climate component is *technically* optional, but is the primary representation of your heat pump in ESPHome.  You should probably add this.
 
+```yaml
+select:
+  - platform: mitsubishi_uart
+    muart_id: heat_pump
+```
+This will add a select component for vertical vane direction (for units that support it), and for choosing the temperature source (defaults to just Thermostat and Internal Temperature as options, but more sensors can be added (see below)).
 ### Other Configuration Options
