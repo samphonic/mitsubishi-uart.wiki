@@ -68,4 +68,27 @@ select:
     muart_id: heat_pump
 ```
 This will add a select component for vertical vane direction (for units that support it), and for choosing the temperature source (defaults to just Thermostat and Internal Temperature as options, but more sensors can be added (see below)).
+
+```yaml
+sensor:
+  - platform: mitsubishi_uart
+    muart_id: heat_pump
+```
+This will add a collection of additional sensors to surface data from the heat pump that doesn't map into the climate component.
+
 ### Other Configuration Options
+```yaml
+sensor:
+  - platform: template
+    id: fake_temp
+    name: "Fake Temperature"
+    lambda: |-
+      return 19.5;
+    update_interval: 60s
+
+select:
+  - platform: mitsubishi_uart
+    muart_id: heat_pump
+    source_sensor_ids: ["fake_temp"]
+```
+It's possible to add additional sensors (returning values as degrees Celsius!) to the select component.  This allows you to choose which temperature the unit uses as the current room temperature (using template sensors, you could also e.g. use the average of several rooms).
