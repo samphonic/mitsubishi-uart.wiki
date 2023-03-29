@@ -33,4 +33,33 @@ logger:
 ```
 If you're using the primary UART (for example GPIO1/3 on the ESP8266), you'll need to disable serial logging.
 
+``` yaml
+mitsubishi_uart:
+  id: heat_pump
+  
+  #ID of UART components connected to heat pump/thermostat
+  hp_uart: hp_uart 
+  #tstat_uart: tstat_uart #Uncomment only if you have a thermostat connected
+
+  #If true, the microcontroller will not generate any packets of its own and only 
+  # listen (only really useful with thermostat, but good for testing)
+  passive_mode: false
+
+  #If true, the microcontroller will forward packets between a thermostat and the heat pump
+  forwarding: false
+
+  #Recommend something like 5-120 seconds here.  This will affect the lag between
+  # a change in Home Assistant and seeing that change reflected in the current state of the components.
+  update_interval: 5s
+```
+This is the basic configuration section that defines the mUART component, its hardware connections, and settings.  This is required.
+
+```yaml
+climate:
+  - platform: mitsubishi_uart
+    name: "Office Heat Pump"
+    muart_id: heat_pump
+```
+The climate component is *technically* optional, but is the primary representation of your heat pump in ESPHome.  You should probably add this.
+
 ### Other Configuration Options
