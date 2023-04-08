@@ -15,6 +15,15 @@ It's preferable to use hardware UART pins if available, but I had a fair amount 
 ### ESPHome Basic Config
 
 ``` yaml
+external_components:
+  - source:
+      type: git
+      url: https://github.com/Sammy1Am/mitsubishi-uart
+      ref: main
+```
+This will pull the code necessary for this integration from GitHub.  Currently there aren't any release tags, so ref `main` just pulls the latest commit.
+
+``` yaml
 uart:
   - id: hp_uart
     baud_rate: 2400 #9600 for some systems
