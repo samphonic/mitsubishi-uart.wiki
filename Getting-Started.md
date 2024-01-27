@@ -46,7 +46,7 @@ If you're using the primary UART (for example GPIO1/3 on the ESP8266), you'll ne
 mitsubishi_uart:
   heatpump_uart: hp_uart
 ```
-This is the basic configuration section that defines the mUART component.  The `heatpump_uart:` should be set to the ID of the UART you configured above.
+This is the basic configuration section that defines the mUART component.  `heatpump_uart:` should be set to the ID of the UART you configured above.
 
 ### Other Configuration Options
 ```yaml
