@@ -1,4 +1,4 @@
-
+This packet is occasionally sent by the MHK2 thermostat, but it doesn't generate a response from the heat pump.  It's possible other systems might actually respond.  The 'Possible Values' below are the only sequence I've seen, but I'll try to catalog others if they show up.  A packet type of `0x41` suggests it's trying to set a setting of some sort, but the lack of response (and amount of bytes filled in) is suspicious.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
@@ -7,9 +7,14 @@
 |2||82
 |3||F2
 |4||C3
-|5||
-|6||
-|7||
-|8||
-|8||
-|8||
+|5||5C
+|6||0C
+|7||08
+|8||CC
+|9||30
+|10||CB
+|11||0E
+|12||32
+|13||01
+|14||00
+|15||01
