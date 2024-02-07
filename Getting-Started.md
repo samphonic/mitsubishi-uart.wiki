@@ -99,3 +99,32 @@ mitsubishi_uart:
       ...
 ```
 These sections contain the configuration for the built-in sensor and select components provided by the Mitsubishi UART component.  Generally the defaults here should be fine, but just in case you need to modify or access these, here they are.
+
+### Thermostat Setup
+It's possible to connect a thermostat like an MHK2 to the microcontroller to allow a second point of control (or use it as a temperature sensor).  Using the same CN105 connection, the thermostat should be connected to a second pair of UART pins (instructions at [mhk1_mqtt](https://github.com/akamali/mhk1_mqtt) might be helpful).
+
+A second UART Component should be defined:
+``` yaml
+uart:
+  ...
+  - id: ts_uart
+    baud_rate: 2400 #9600 for some systems
+    parity: EVEN
+    rx_pin:
+      number: GPIO16
+    tx_pin:
+      number: GPIO14
+```
+
+And added to the main Mitsubishi UART component:
+
+``` yaml
+mitsubishi_uart:
+  heatpump_uart: hp_uart
+  thermostat_uart: tstat_uart
+  ...
+```
+
+The microcontroller will forward most packets transparently, so the thermostat should work exactly as it normally would.  The only exception is that unless "Thermostat" is chosen as the temperature source, the packets containing temperature data from the thermostat will be intercepted and not sent to the heat pump.
+
+In general the thermostat and microcontroller should play nice; i.e. if you make a change on one, it should be reflected on the other.  The biggest source of conflict is that if the thermostat has a schedule it will still send commands to make the unit follow its schedule even if the microcontroller / Home Assistant has sent other commands.
