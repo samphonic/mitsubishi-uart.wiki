@@ -1,0 +1,12 @@
+This packet appears to be a generic "get" command to the HVAC unit, and is used to query information about the heat pump currently running. This packet type is analogous to an HTTP `GET` request.
+
+The first byte of this packet contains the command type to retrieve information about, which is also used as a disambiguator. This field does not appear to normally have a body under standard operating conditions, but may if a Kumo Cloud is connected.
+
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|CommandType|Multiple|Partial|
+|1-15|Body?|N/A|N/A|Typically all zeroes|
+
+Known command types so far:
+
+* [[(0x02) Get Setting]]
