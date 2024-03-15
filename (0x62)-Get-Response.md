@@ -10,3 +10,4 @@ The first byte of this packet represents the command type that is being responde
 Known command types so far:
 
 * [[(0x02) Get Setting]]
+* [[(0x06) Get Operation State]]
