@@ -15,6 +15,13 @@ This packet is occasionally sent by the MHK2 thermostat, but it doesn't generate
 |10||CB,E7
 |11||0E,3D
 |12||32,B2
-|13||01
+|13||01,00
 |14||00,01
-|15||01
+|15||01,00
+
+Sample Packets:
+
+```
+[FC 41 01 30 10] A7 34 82 F2 CB 4E 4C 08 CC 30 E7 3D B2 00 00 00 [F0]
+[FC 41 01 30 10] A7 34 82 F2 CB 4E 4C 08 CC 30 E7 3D B2 01 01 01 [ED]
+```
