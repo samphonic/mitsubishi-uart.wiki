@@ -14,6 +14,7 @@ This command returns information about the heat pump's current run status. It is
 
 |Bit|Purpose|Supported by mUART|Notes|
 |---|-------|------------------|-----|
-|2|Defrost||The outdoor unit is in a defrost cycle.|
-|3|Preheat||The system is preheating.|
-|4|Standby||The unit is in standby mode (another unit is requesting the opposite mode).|
+|0|Filter||The filter needs to be serviced.|
+|1|Defrost||The outdoor unit is in a defrost cycle.|
+|2|Preheat||The system is preheating.|
+|3|Standby||The unit is in standby mode (another unit is requesting the opposite mode).|
