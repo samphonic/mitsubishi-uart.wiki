@@ -1,4 +1,4 @@
-This packet appears to serve as an acknowledgement to a [[(0x41)-Set-Request]] packet. It does not appear to contain any sort of identification of which packet it is responding to.
+This packet appears to serve as an acknowledgement to a [[(0x41) Set Request]] packet. It does not appear to contain any sort of identification of which packet it is responding to.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
