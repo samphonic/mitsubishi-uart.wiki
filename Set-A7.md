@@ -25,3 +25,5 @@ Sample Packets:
 [FC 41 01 30 10] A7 34 82 F2 CB 4E 4C 08 CC 30 E7 3D B2 00 00 00 [F0]
 [FC 41 01 30 10] A7 34 82 F2 CB 4E 4C 08 CC 30 E7 3D B2 01 01 01 [ED]
 ```
+
+With a Kumo Cloud unit attached, the MHK2 was sent a [[(0x61) Set Response]] packet in return, with `ResponseCode = 0x00`. This appears to be an ACK of receiving this packet.
