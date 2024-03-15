@@ -11,3 +11,4 @@ Known command types so far:
 
 * [[(0x02) Get Setting]]
 * [[(0x06) Get Operation State]]
+* [[(0x09) Get Run State]]
