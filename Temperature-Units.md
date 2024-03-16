@@ -18,6 +18,12 @@ def legacy_to_celsius(data):
 
 It is not known if legacy systems also support fractional values - SWICago's library seems to imply that they do not.
 
-### Converting Enhanced Temperatures
+## Converting Enhanced Temperatures
 
 Enhanced temperatures are far simpler to calculate, capable of being converted from the wire using the formula `(wire_data - 128) / 2`. Likewise, a temperature value can be converted to wire format using `(temp * 2) + 128`.
+
+## Celsius/Fahrenheit Conversion
+
+As many people may have noticed, Home Assistant and other applications taking care of the C-to-F conversion may end up off by a degree. Mitsubishi appears to use a custom lookup table to do these conversions, which has some inconsistencies like 86 F equaling 29.5 C.
+
+It's suspected that this is caused by a limitation in the ability for certain hardware to properly convert units, leading to extremely imprecise rounding. The exact code to get this to work as expected in more sane environments is not currently known.
