@@ -40,7 +40,7 @@ When decoding this value, use byte 3 if it's non-zero. Otherwise, use byte 2. Fo
 
 ## Type 0xA6 - Unknown Packet
 
-Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
+Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer. Only sent under certain conditions, unclear what those are yet.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
 |2||00
 |3||00
 |4||00
-|5||34,30
+|5|% Relative Humidity|0x00 to 0x64 (?)|No||
 |6||00
 |7||01
 |8||00
