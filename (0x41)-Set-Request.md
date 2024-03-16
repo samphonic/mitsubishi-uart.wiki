@@ -93,6 +93,8 @@ This packet is occasionally sent by the MHK2 thermostat, but it doesn't generate
 Sample Packets:
 
 ```
+[FC 41 01 30 10] A7 34 82 F2 C3 5C 0C 08 CC 30 CB 0E 32 01 00 01 [??]
+
 [FC 41 01 30 10] A7 34 82 F2 CB 4E 4C 08 CC 30 E7 3D B2 00 00 00 [F0]
 [FC 41 01 30 10] A7 34 82 F2 CB 4E 4C 08 CC 30 E7 3D B2 01 01 01 [ED]
 [FC 41 01 30 10] A7 34 82 F2 00 00 00 00 00 00 00 00 00 00 00 00 [2F]  // possible fluke?
