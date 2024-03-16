@@ -34,8 +34,10 @@ The first byte of this packet is the command type, which is used as a disambigua
 |---|---|---|---|---|
 |0|Command|0x07|Yes||
 |1|Flags|0x00 Use Internal<br/>0x01 Remote Temp|Yes|
-|2|?|?|?|Unclear, could be temperature table value?
-|3|Remote Temp||Yes|Temperature calculated as `(temp-in-C * 2) + 128`|
+|2|Remote Temperature|?|?|May not be set if extended temperature is present.
+|3|Extended Remote Temperature||Yes|Temperature calculated as `(temp-in-C * 2) + 128`|
+
+When decoding this value, use byte 3 if it's non-zero. Otherwise, use byte 2. For sending, it appears to be safe to send just byte 3, but this may cause issues with older units.
 
 ## Type 0xA6 - Unknown Packet
 
