@@ -16,6 +16,8 @@ All packets have a 5 byte header at the beginning, and a 1 byte checksum at the 
 
 I would absolutely love any sort of informational contributions anyone has to make this as complete a picture as possible.  Even bytes/packets that aren't useful from an ESPHome standpoint may be useful for other projects.
 
+A list of strange/unique transmissions is available at [[Interesting Packets]].
+
 ### Header
 |Byte|Purpose|Possible Values|Supported by mUART|
 |---|---|---|---|
