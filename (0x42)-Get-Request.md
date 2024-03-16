@@ -1,6 +1,6 @@
 This packet appears to be a generic "get" command to the HVAC unit, and is used to query information about the heat pump currently running. This packet type is analogous to an HTTP `GET` request. The response to this packet will be a [[(0x62) Get Response]] packet.
 
-The first byte of this packet contains the command type to retrieve information about, which is also used as a disambiguator. This field does not appear to normally have a body under standard operating conditions, but may if a Kumo Cloud is connected.
+The first byte of this packet contains the command type to retrieve information about, which is also used as a disambiguator. This field does not appear to normally have a body under standard operating conditions - except for [one known case](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Interesting-Packets#kumomhk2-heartbeat).
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
