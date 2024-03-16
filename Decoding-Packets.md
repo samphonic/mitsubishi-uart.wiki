@@ -37,6 +37,3 @@ Get and Set commands use the first byte of the payload to specify the type of ge
 * [[(0x61) Set Response]]
 * [[(0x42) Get Request]]
 * [[(0x62) Get Response]]
-  * [[(0x02) Get Settings]]
-  * [[(0x06) Get Operation State]]
-  * [[(0x09) Get Run Status]]
