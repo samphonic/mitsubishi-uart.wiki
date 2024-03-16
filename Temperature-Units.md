@@ -1,0 +1,23 @@
+The IT Protocol has two separate mechanisms of carrying temperature information over the wire: a limited "legacy" temperature value and a higher-ranged "extended" temperature value. Most (modern?) heat pumps and systems seem to prefer the extended temperature and it is generally safe to only use the legacy temperature if the extended value is missing.
+
+## Converting Legacy Temperature
+
+Legacy temperatures will have a binary value of `0x00` to `0x1F`, which spans the range of 16 to 31.5 degrees Celsius. 
+
+A wire signal can be converted from a temperature value through the following code:
+
+```python
+def legacy_to_celsius(data):
+    temp = (31 - data % 0x10)
+    
+    if data // 0x10 > 0:
+        temp += 0.5
+    
+    return temp
+```
+
+It is not known if legacy systems also support fractional values - SWICago's library seems to imply that they do not.
+
+### Converting Enhanced Temperatures
+
+Enhanced temperatures are far simpler to calculate, capable of being converted from the wire using the formula `(wire_data - 128) / 2`. Likewise, a temperature value can be converted to wire format using `(temp * 2) + 128`.
