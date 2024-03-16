@@ -12,13 +12,12 @@ The first byte of this packet is the command type, which is used as a disambigua
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
 |0|Command|0x01|Yes|
-|1|Flags1|Traditional hex flags|Partially|This indicates which fields are being set in this packet (see notes on bytes below)|
-|2|Flags2|Traditional hex flags|Partially|
-|3|Power|0x00 Off<br/>0x01 On|No|Flags1: 0x01|
-|4|Mode|0x01 Heat<br/>0x02 Dry<br/>0x03 Cool<br/>0x07 Fan<br/>0x08 Auto|No|Flags1: 0x02|
-|5|Target Temp Code|||Flags1: 0x04|
-|6|Fan|0xFF ?||Flags1: 0x08|
-|7|Vane|||Flags1: 0x10|
+|1-2|UpdateFlags|Traditional hex flags|Partially|Indicates which parameters to update.|
+|3|Power|0x00 Off<br/>0x01 On|No|Update flag 0x0001|
+|4|Mode|0x01 Heat<br/>0x02 Dry<br/>0x03 Cool<br/>0x07 Fan<br/>0x08 Auto|No|Update flag 0x0002|
+|5|Legacy Target Temperature|||Update flag 0x0004|
+|6|Fan|0xFF ?||Update flag 0x0008|
+|7|Vane|||Update flag 0x0010|
 |8|
 |9|
 |10|
