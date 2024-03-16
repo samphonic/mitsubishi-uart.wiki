@@ -34,12 +34,6 @@ I would absolutely love any sort of informational contributions anyone has to ma
 Get and Set commands use the first byte of the payload to specify the type of getting/setting to be done, so packets are partitioned by this byte as well:
 
 * [[(0x41) Set Request]]
-  * [[(0x01) Settings]]
-  * [[(0x07) Remote Temperature]]
-  * [[(0xA6) ?|Set-A6]]
-  * [[(0xA7) ?|Set-A7]]
-  * [[(0xA8) ?|Set-A8]]
-  * [[(0xAA) ?|Set-AA]]
 * [[(0x61) Set Response]]
 * [[(0x42) Get Request]]
 * [[(0x62) Get Response]]
