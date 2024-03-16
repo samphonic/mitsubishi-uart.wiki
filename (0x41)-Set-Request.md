@@ -33,8 +33,8 @@ The first byte of this packet is the command type, which is used as a disambigua
 |---|---|---|---|---|
 |0|Command|0x07|Yes||
 |1|Flags|0x00 Use Internal<br/>0x01 Remote Temp|Yes|
-|2|Remote Temperature|?|?|May not be set if extended temperature is present.
-|3|Extended Remote Temperature||Yes|Temperature calculated as `(temp-in-C * 2) + 128`|
+|2|Remote Temperature|0x00 to 0x3F|?|May not be set if extended temperature is present.<br/>Decode with `8 + data * 0.5`.
+|3|Extended Remote Temperature|0x80 to 0xD0|Yes|See [[Temperature Units]] for info.|
 
 When decoding this value, use byte 3 if it's non-zero. Otherwise, use byte 2. For sending, it appears to be safe to send just byte 3, but this may cause issues with older units.
 
