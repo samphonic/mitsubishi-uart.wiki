@@ -27,4 +27,6 @@ The Kumo and MHK2 appear to participate in a special heartbeat exchange every so
 |C5|MHK2|Kumo|`[FC.41.01.30.10] AB 01 1C E0 AC 03 00 00 00 00 00 00 00 00 00 00 [26]`
 |C6|Kumo|MHK2|`[FC.62.01.30.10] AB 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [B1]`
 
-Naively, this appears to be some kind of time and other state synchronization step, but the exact values are undetermined. Note that this packet type is *not* sent unless the MHK2 has detected that it's connected to a Kumo unit (somehow?)
+Naively, this appears to be some kind of time and other state synchronization step, but the exact values are undetermined. Note that this packet type is *not* sent unless the MHK2 has detected that it's connected to a Kumo unit (somehow?).
+
+Also of note is that these packets appear to be the only [[(0x42) Get Request]] packets that include a body. It is unclear if this is a bug or if this has a specific meaning/changes behavior of the Kumo unit.
