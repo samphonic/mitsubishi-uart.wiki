@@ -1,6 +1,6 @@
 This page documents captured packets of note that are not yet fully decoded, but may contain something of interest.
 
-## Kumo/MHK2 Hearbeat
+## Kumo/MHK2 Heartbeat
 
 The Kumo and MHK2 appear to participate in a special heartbeat exchange every so often. Three such back-to-back transactions are included below:
 
