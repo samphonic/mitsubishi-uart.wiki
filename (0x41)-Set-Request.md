@@ -125,6 +125,8 @@ Sample Packets:
 [FC 41 01 30 10] A8 01 1C DD 52 68 00 00 00 00 00 00 00 00 00 00 [22]
 ```
 
+See [this page](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Interesting-Packets#kumomhk2-heartbeat) for in-situ information about this packet.
+
 ## Type AA 
 
 Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
