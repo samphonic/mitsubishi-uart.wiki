@@ -52,7 +52,7 @@ This command returns information about the heat pump's current run status. It is
 
 Requested by thermostat in a 0x42 packet, response from Kumo in 0x62. 
 
-Sample Packets:
+Sample Packets from Kumo:
 
 ```
 [FC 62 01 30 10] A9 1C E0 AB 71 00 00 AD B3 00 00 00 00 00 00 00 [3C]
