@@ -12,3 +12,10 @@ I'm very much looking forward to working with anyone that wants to help improve 
 ### Developers:
 * [[Decoding Packets]]
 * [[Temperature Units]]
+
+### Requests For Information
+
+We're particularly interested in getting packet captures for users with the following hardware configurations:
+
+* Extra indoor/outdoor temperature sensors linked to Kumo Cloud
+* Air handlers *without* horizontal vanes.
