@@ -23,4 +23,5 @@ Sample Packets:
 
 ```
 [FC.7B.01.30.10] C9.03.00.20.00.0A.07.05.E4.25.A6.BC.94.B8.A6.B8 2D  // Heat Pump -> ESP32 and Kumo Cloud -> MHK2
+[FC.7B.01.30.10] C9.03.00.20.00.14.07.75.0C.05.A0.BE.94.BE.A0.BE A9 // MSZ-GL06NA -> mUART
 ```
