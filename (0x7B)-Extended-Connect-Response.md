@@ -7,17 +7,17 @@ A response to an extended connect request, as sent in a [[(0x5B) Extended Connec
 | 7-15|Unit Capabilities|(See below)||
 
 |Byte|Bitmask|Purpose|
-|---|---|---|
-|7|0x02|0=Has Heat, 1=No Heat|
-|7|0x20|Has air direction|
-|7|0x40|Supports direction swing|
-|8|0x01|0=Has dry function; 1=No dry|
-|8|0x02|0=Has Ventilation; 1=No Ventilation|
+|----|-------|-------|
+|7|0x02|Heat Disabled (if true)|
+|7|0x20|Vane support|
+|7|0x40|Vane swing support|
+|8|0x01|Dry function disabled (if true)|
+|8|0x02|Fan function disabled (if true)|
 |8|0x04|Has extended temperature range|
-|8|0x10|0=Has auto fan speed; 1=No auto|
-|8|0x20|Has unit function setting|
-|8|0x40|Has test run|
-|8|0x80|Display setting temp of dry|
+|8|0x10|Automatic Fan Speed support|
+|8|0x20|Installer Settings (Function) support|
+|8|0x40|Test Mode support|
+|8|0x80|Supports dry temperature|
 |9|0x01|Has status display|
 
 Sample Packets:
