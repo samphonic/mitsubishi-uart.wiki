@@ -84,4 +84,5 @@ Sample Packets:
 
 ```
 [FC 62 01 30 10] AB 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [B1] // Repeated many times as-is.
+[fc 42 01 30 10] ab 01 1c e1 1b aa 00 00 00 00 00 00 00 00 00 00 [0f]
 ```
