@@ -80,10 +80,10 @@ Sample Packets from Kumo:
 
 Requested by thermostat in a 0x42 packet, response from Kumo in 0x62. Follows a 0xA9 request/response cycle.
 
+No variance of this packet has been seen yet.
+
 Sample Packets:
 
 ```
 [FC 62 01 30 10] AB 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [B1] // Repeated many times as-is.
-
-[fc 42 01 30 10] ab 01 1c e1 1b aa 00 00 00 00 00 00 00 00 00 00 [0f]
 ```
