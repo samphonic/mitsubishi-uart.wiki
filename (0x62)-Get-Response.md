@@ -103,7 +103,9 @@ These were extracted from Kumo UI, and don't particularly make much sense. It's 
 
 Requested by thermostat in a 0x42 packet, response from Kumo in 0x62.
 
-> ⚠️ **Warning:** The below table is speculative and not confirmed. Implementations should not use these definitions until they've been verified more closely. 
+> ⚠️ **Warning:** The below table is speculative and not confirmed. 
+> 
+> Implementations should not use these definitions until they've been verified more closely. 
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
