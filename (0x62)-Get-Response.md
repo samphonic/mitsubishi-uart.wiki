@@ -30,7 +30,11 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 
 ## Type 0x03 - Get Room/Remote Temp
 
-TODO
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|Command|0x03|Yes|
+|5|Current Legacy Temperature|See [Legacy Current Temperature](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Temperature-Units#converting-legacy-current-temperature)|||
+|8|Current Temperature|See [Enhanced Temperature](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Temperature-Units#converting-enhanced-temperatures)|||
 
 ## Type 0x04 - Get Error State
 
