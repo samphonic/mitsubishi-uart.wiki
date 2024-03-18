@@ -1,8 +1,8 @@
 The IT Protocol has two separate mechanisms of carrying temperature information over the wire: a limited "legacy" temperature value and a higher-ranged "extended" temperature value. Most (modern?) heat pumps and systems seem to prefer the extended temperature and it is generally safe to only use the legacy temperature if the extended value is missing.
 
-## Converting Legacy Temperature
+## Converting Legacy Setpoint Temperatures
 
-Legacy temperatures will have a binary value of `0x00` to `0x1F`, which spans the range of 16 to 31.5 degrees Celsius. 
+Legacy setpoint temperatures will have a binary value of `0x00` to `0x1F`, which spans the range of 16 to 31.5 degrees Celsius. 
 
 A wire signal can be converted from a temperature value through the following code:
 
