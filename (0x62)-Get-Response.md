@@ -17,7 +17,13 @@ TODO
 
 ## Type 0x04 - Get Error State
 
-TODO
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|CommandType|0x04|No|
+|4-5|Error Code|0x8000|No|0x8000 is "all clear", other values TBD|
+|6|Two Character Code|0x00|No|User-friendly (?) error code|
+
+Certain error codes have a textual representation at https://app.kumocloud.com/json/fault-codes.json.
 
 ## Type 0x06 - Get Operation State
 
