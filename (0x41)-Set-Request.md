@@ -14,9 +14,9 @@ The first byte of this packet is the command type, which is used as a disambigua
 |0|Command|0x01|Yes|
 |1-2|Update Flags|Traditional hex flags|Partially|Indicates which parameters to update.|
 |3|Power|0x00: Off<br/>0x01: On<br>0x02: Test Mode|No|Update flag 0x0001|
-|4|Operating Mode|0x01: Heat<br/>0x02: Dehumidify<br/>0x03: Cool<br/>0x07: Fan<br/>0x08: Auto|No|Update flag 0x0002|
-|5|Legacy Target Temperature|0x00 to 0x1F<br/>See [[Temperature Units]]||Update flag 0x0004|
-|6|Fan|0x00: Auto<br/>0x01: Quiet<br/>0x02: Low<br/>0x03: Medium<br/>0x05: High<br>0x06: Very High||Update flag 0x0008<br/>Not all values supported for all units.|
+|4|Operating Mode|See below|No|Update flag 0x0002|
+|5|Legacy Target Temperature|See [[Temperature Units]]||Update flag 0x0004|
+|6|Fan|See below||Update flag 0x0008<br/>Not all values supported for all units.|
 |7|Vertical Vane|0x00: Auto<br/>0x01 - 0x05: Position X<br/>0x07: Swing||Update flag 0x0010<br>Defaults to 0x5 on air handlers (?)|
 |8|
 |9|
@@ -26,6 +26,34 @@ The first byte of this packet is the command type, which is used as a disambigua
 |13|Horizontal Vane|0x01: Full Left<br/>0x02: Left<br/>0x03: Center<br/>0x04: Right<br/>0x05: Full Right<br/>0x08: Split<br/>0x0C: Swing||Update Flag 0x0100|
 |14|Target Temperature|Varies<br/>See [[Temperature Units]]||Update Flag 0x0004.<br />Takes priority over legacy temperature|
 |15|
+
+### Operation Modes
+
+|Value|Name|Notes|
+|-----|----|-----|
+|1|Heat||
+|2|Dehumidify||
+|3|Cool||
+|7|Fan||
+|8|Auto|Chooses mode based on current temp and setpoint|
+|9|i-see Heat|Cannot be set|
+|10|i-see Dry|Cannot be set|
+|11|i-see Cool|Cannot be set|
+
+The precise purpose for the i-see flags is currently unknown. It is *likely* safe to use `iSee` as a byte if `(mode / 0x08 == 1)`, with the actual mode as `mode % 0x08`, but this is not confirmed.
+
+### Fan Modes
+
+Supported fan modes can be extracted from the [[(0x7B) Extended Connect Response]] packet.
+
+|Value|Name|
+|-----|----|
+|0|Auto|
+|1|Very Low|
+|2|Low|
+|3|Medium|
+|4|High|
+|5|Very High|
 
 ### Prohibit Flags
 
