@@ -101,7 +101,17 @@ These were extracted from Kumo UI, and don't particularly make much sense. It's 
 
 ## Type A9
 
-Requested by thermostat in a 0x42 packet, response from Kumo in 0x62. 
+Requested by thermostat in a 0x42 packet, response from Kumo in 0x62.
+
+> ⚠️ **Warning:** The below table is speculative and not confirmed. Implementations should not use these definitions until they've been verified more closely. 
+
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|CommandType|0xA9||
+|1-4|Timestamp|Varies||A UNIX-like timestamp from a currently-unknown epoch.|
+|7|Auto Heat Setpoint|Enhanced Temperature|No||
+|8|Auto Cool Setpoint|Enhanced Temperature|No||
+|10|???|0x00, 0x07|
 
 Sample Packets from Kumo:
 
