@@ -49,6 +49,16 @@ Appear to lock out certain settings on the MHK?
 
 When decoding this value, use byte 3 if it's non-zero. Otherwise, use byte 2. For sending, it appears to be safe to send just byte 3, but this may cause issues with older units.
 
+## Type 0x08 - Set Run Status
+
+Seems to correlate (at least partially) with [[0x62/0x09 Get Run Status|(0x62)-Get-Response#Type 0x09 - Get Run Status]]. Name/other flags TBD.
+
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|Command|0x01|Yes|
+|1-2|Update Flags|Traditional hex flags|Partially|Indicates which parameters to update.|
+|3|Filter Reset|0x00: No<br/>0x01: Yes|||Update flag 0x0001|
+
 ## Type 0xA6 - Unknown Packet
 
 Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer. Only sent under certain conditions, unclear what those are yet.
