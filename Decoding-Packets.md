@@ -1,14 +1,15 @@
 Packets sent on Mitsubishi's CN105 port seem to follow a general structure, but the specific content is still not entirely well mapped out.  Eventually I'm hoping to have this wiki compile all the known information, but for now here are several sources of packet data:
 
-Has a lot of water-heater related commands: <br> *https://github.com/m000c400/Mitsubishi-CN105-Protocol-Decode* <br>
-Other projects that have decoded these packets:<br>
-*https://github.com/m000c400/Mitsubishi-CN105-Protocol-Decode* <br>
-*https://github.com/SwiCago/HeatPump*<br>
-This issue in particular has a lot of exploration of additional packets:<br>
-*https://github.com/SwiCago/HeatPump/issues/39* <br>
-These threads are long and very poorly searchable, but do contain some additional decoding information: <br>
-https://app.gitter.im/#/room/#Mitsubishi-Heat-Pump_Lobby:gitter.im <br>
-https://app.gitter.im/#/room/#Mitsubishi-CN105-Protocol-Decode_community:gitter.im
+### Other Data Sources
+
+* **[SwiCago/HeatPump](https://github.com/SwiCago/HeatPump)** - This is the canonical reference for CN105 control for now, and is probably one of the most documented systems to date. 
+    * [Issue #39](https://github.com/SwiCago/HeatPump/issues/39) contains a list of packets that have been discovered by the community. 
+    * There's also [a chat room](https://app.gitter.im/#/room/#Mitsubishi-Heat-Pump_Lobby:gitter.im) for this that's reasonably active.
+* **[m000c400/Mitsubishi-CN105-Protocol-Decode](https://github.com/m000c400/Mitsubishi-CN105-Protocol-Decode)** - Reference for Ecodan/Hot Water Heat Pump Systems
+    * Also has [a chat room](https://app.gitter.im/#/room/#Mitsubishi-CN105-Protocol-Decode_community:gitter.im) available.
+* **[akamali/mitsubishi_heatpump_emulator](https://github.com/akamali/mitsubishi_heatpump_emulator)** - A relatively feature-filled emulator for CN105 heat pumps; useful for debugging and contains some other interesting research.
+
+
 
 ---
 
