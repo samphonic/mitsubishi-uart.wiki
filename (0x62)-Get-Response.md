@@ -13,7 +13,7 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|Command|0x01|Yes|
+|0|Command|0x02|Yes|
 |3|Power||No||
 |4|Operating Mode||No||
 |5|Legacy Target Temperature||||
