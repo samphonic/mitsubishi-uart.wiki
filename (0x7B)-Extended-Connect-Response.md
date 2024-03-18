@@ -56,9 +56,11 @@ The exact mapping as to fan speed names is currently unclear, though the below m
 ```python3
 {
     1: ["HIGH"],
-    2: ["LOW". "HIGH"],
+    2: ["LOW", "HIGH"],
     3: ["LOW", "MEDIUM", "HIGH"],
     4: ["LOW", "MEDIUM", "HIGH", "VERY_HIGH"]
     5: ["VERY_LOW", "LOW", "MEDIUM", "HIGH", "VERY_HIGH"]
 }
 ```
+
+Note that these values *may not* correspond with the actual numbers provided to the fan system - verification of this will need to be done!
