@@ -7,6 +7,7 @@ Packets sent on Mitsubishi's CN105 port seem to follow a general structure, but 
     * There's also [a chat room](https://app.gitter.im/#/room/#Mitsubishi-Heat-Pump_Lobby:gitter.im) for this that's reasonably active.
 * **[m000c400/Mitsubishi-CN105-Protocol-Decode](https://github.com/m000c400/Mitsubishi-CN105-Protocol-Decode)** - Reference for Ecodan/Hot Water Heat Pump Systems
     * Also has [a chat room](https://app.gitter.im/#/room/#Mitsubishi-CN105-Protocol-Decode_community:gitter.im) available.
+    * Doesn't focus much on heaters (model code `0x027A`), but still helpful as a systems reference even if packets aren't applicable.
 * **[akamali/mitsubishi_heatpump_emulator](https://github.com/akamali/mitsubishi_heatpump_emulator)** - A relatively feature-filled emulator for CN105 heat pumps; useful for debugging and contains some other interesting research.
 * **[akamali/mhk1_mqtt](https://github.com/akamali/mhk1_mqtt)** - Another ready-to-use library with support for MHK1 passthrough.
 * **[dlarrick/pykumo](https://github.com/dlarrick/pykumo)** - A library for interfacing with Kumo Cloud. Useful for data association purposes.
@@ -24,8 +25,7 @@ A list of strange/unique transmissions is available at [[Interesting Packets]].
 |---|---|---|---|
 |0|Sync|0xFC|Yes|
 |1|Packet Type|See table below|Most types to some extent|
-|2|Unknown|0x01 (others?)|?|
-|3|Unknown|0x30 (others?)|?|
+|2-3|Model/System Identifier|0x0130|N/A|
 |4|Payload Size|0x00-0x10|Yes|
 
 ### Packets by Type
