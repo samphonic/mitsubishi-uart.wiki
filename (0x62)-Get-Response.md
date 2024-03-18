@@ -46,7 +46,7 @@ This packet has not been observed over the wire yet. It seems likely there's a f
 |4-5|Error Code|0x8000|No|0x8000 is "all clear", other values TBD|
 |6|Two Character Code|0x00|No|User-friendly (?) error code|
 
-Certain error codes have a textual representation at https://app.kumocloud.com/json/fault-codes.json.
+Certain error codes have a textual representation at https://app.kumocloud.com/json/fault-codes.json. The two-character code needs to be mapped from hex to a specific display format (TODO: link sample code to do that here).
 
 ## Type 0x06 - Get Operation State
 
