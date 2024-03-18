@@ -17,7 +17,7 @@ The first byte of this packet is the command type, which is used as a disambigua
 |4|Operating Mode|0x01: Heat<br/>0x02: Dehumidify<br/>0x03: Cool<br/>0x07: Fan<br/>0x08: Auto|No|Update flag 0x0002|
 |5|Legacy Target Temperature|0x00 to 0x1F<br/>See [[Temperature Units]]||Update flag 0x0004|
 |6|Fan|0x00: Auto<br/>0x01: Quiet<br/>0x02: Low<br/>0x03: Medium<br/>0x05: High<br>0x06: Very High||Update flag 0x0008<br/>Not all values supported for all units.|
-|7|Vane|0x00: Auto<br/>0x01 - 0x05: Position X<br/>0x07: Swing||Update flag 0x0010<br>Defaults to 0x5 on air handlers (?)|
+|7|Vertical Vane|0x00: Auto<br/>0x01 - 0x05: Position X<br/>0x07: Swing||Update flag 0x0010<br>Defaults to 0x5 on air handlers (?)|
 |8|
 |9|
 |10|
