@@ -11,6 +11,10 @@ The first byte of this packet represents the command type that is being responde
 
 TODO
 
+## Type 0x03 - Get Room/Remote Temp
+
+TODO
+
 ## Type 0x04 - Get Error State
 
 TODO
