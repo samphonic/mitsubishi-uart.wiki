@@ -17,6 +17,8 @@ TODO
 
 ## Type 0x04 - Get Error State
 
+This packet has not been observed over the wire yet. It seems likely there's a flag somewhere in a standard packet to inform the MHK2/Kumo to request error information? 
+
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
 |0|CommandType|0x04|No|
