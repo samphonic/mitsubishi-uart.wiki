@@ -7,6 +7,4 @@ The first byte of this packet contains the command type to retrieve information 
 |0|CommandType|Multiple|Partial|
 |1-15|Body?|N/A|N/A|Typically all zeroes|
 
-Known command types so far:
-
-* [[(0x02) Get Setting]]
+The command types for this packet are listed in the [[(0x62) Get Response]] page, as bodies usually aren't relevant here.
