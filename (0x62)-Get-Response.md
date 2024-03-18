@@ -111,6 +111,7 @@ Requested by thermostat in a 0x42 packet, response from Kumo in 0x62.
 |---|---|---|---|---|
 |0|CommandType|0xA9||
 |1-4|Timestamp|Varies||A UNIX-like timestamp from a currently-unknown epoch.|
+|6|???|0x00, 0x01|
 |7|Auto Heat Setpoint|Enhanced Temperature|No||
 |8|Auto Cool Setpoint|Enhanced Temperature|No||
 |10|???|0x00, 0x07|
