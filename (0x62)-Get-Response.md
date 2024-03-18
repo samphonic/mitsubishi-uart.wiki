@@ -72,9 +72,8 @@ This command returns information about the heat pump's current run status. It is
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
 |0|CommandType|0x09||
-|3|StatusFlags|Variable||A bitmask of flags indicating the heat pump's current status.|
-|4|Stage|0x00 - 0x06||The current stage of the heat pump fan.|
-
+|3|Status Flags|See Below||A bitmask of flags indicating the heat pump's current status.|
+|4|Actual Fan Speed|See Below||The current stage of the heat pump fan.|
 
 ### Status Flags
 
@@ -84,6 +83,20 @@ This command returns information about the heat pump's current run status. It is
 |0x02|Defrost||The outdoor unit is in a defrost cycle.|
 |0x04|HotAdjust||The system is preheating.|
 |0x08|Standby||The unit is in standby mode (another unit is requesting the opposite mode).|
+
+### Actual Fan Speeds
+
+These were extracted from Kumo UI, and don't particularly make much sense. It's unclear if "Super Quiet" is below or above "Very Low", for example.
+
+|Value|Name|
+|-----|----|
+|0|Off|
+|1|Very Low|
+|2|Quiet|
+|3|Low|
+|4|Powerful|
+|5|Super Powerful|
+|6|Super Quiet|
 
 ## Type A9
 
