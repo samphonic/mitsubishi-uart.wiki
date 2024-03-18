@@ -21,11 +21,22 @@ The first byte of this packet is the command type, which is used as a disambigua
 |8|
 |9|
 |10|
-|11|Prohibit Flags|0x01: Lock Power<br/>0x02: Lock Operating Mode<br/>0x04: Lock Temperature||Update Flag 0x0040|
+|11|Prohibit Flags|See below||Update Flag 0x0040|
 |12|
 |13|Horizontal Vane|0x01: Full Left<br/>0x02: Left<br/>0x03: Center<br/>0x04: Right<br/>0x05: Full Right<br/>0x08: Split<br/>0x0C: Swing||Update Flag 0x0100|
 |14|Target Temperature|Varies<br/>See [[Temperature Units]]||Update Flag 0x0004.<br />Takes priority over legacy temperature|
 |15|
+
+### Prohibit Flags
+
+Appear to lock out certain settings on the MHK?
+
+|Bit|Purpose|Supported by mUART|Notes|
+|---|-------|------------------|-----|
+|0x01|Lock Power|||
+|0x02|Lock Operating Mode|||
+|0x04|Lock Temperature|||
+
 
 ## Type 0x07 - Set Remote Temperature
 
