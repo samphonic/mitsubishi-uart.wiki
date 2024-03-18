@@ -9,7 +9,24 @@ The first byte of this packet represents the command type that is being responde
 
 ## Type 0x02 - Get Current Settings
 
-TODO
+Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/mitsubishi-uart/wiki/(0x41)-Set-Request#type-0x01---set-settings), and a lot of information is shared with that. See that section for more information.
+
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|Command|0x01|Yes|
+|3|Power||No||
+|4|Operating Mode||No||
+|5|Legacy Target Temperature||||
+|6|Fan||||
+|7|Vane||||
+|8|Prohibit Flags||||
+|9|
+|10|
+|11|Target Temperature||||
+|12|
+|13|
+|14|
+|15|
 
 ## Type 0x03 - Get Room/Remote Temp
 
