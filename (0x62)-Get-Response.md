@@ -25,7 +25,7 @@ TODO
 
 > **Editor's Note:** This may be `GetCompressorState` instead?
 
-This command returns diagnostic (?) information about the heat pump's operating state. This command is not used as part of normal heat pump operation.
+This command returns diagnostic (?) information about the heat pump's operating state. This command does not appear to be used as part of normal heat pump operation.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
