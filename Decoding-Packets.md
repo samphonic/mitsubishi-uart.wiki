@@ -11,6 +11,7 @@ Packets sent on Mitsubishi's CN105 port seem to follow a general structure, but 
 * **[akamali/mitsubishi_heatpump_emulator](https://github.com/akamali/mitsubishi_heatpump_emulator)** - A relatively feature-filled emulator for CN105 heat pumps; useful for debugging and contains some other interesting research.
 * **[akamali/mhk1_mqtt](https://github.com/akamali/mhk1_mqtt)** - Another ready-to-use library with support for MHK1 passthrough.
 * **[dlarrick/pykumo](https://github.com/dlarrick/pykumo)** - A library for interfacing with Kumo Cloud. Useful for data association purposes.
+* **[echavet/MitsubishiCN105ESPHome](https://github.com/echavet/MitsubishiCN105ESPHome)** - Another ESPHome library with some extra findings.
 
 ---
 
