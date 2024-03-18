@@ -44,8 +44,8 @@ Appear to lock out certain settings on the MHK?
 |---|---|---|---|---|
 |0|Command|0x07|Yes||
 |1|Flags|0x00 Use Internal<br/>0x01 Remote Temp|Yes|
-|2|Remote Temperature|0x00 to 0x3F|?|May not be set if extended temperature is present.<br/>Decode with `8 + data * 0.5`.
-|3|Extended Remote Temperature|0x80 to 0xD0|Yes|See [[Temperature Units]] for info.|
+|2|Remote Temperature|See [Legacy Current Temperature](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Temperature-Units#converting-legacy-current-temperature)|?|
+|3|Extended Remote Temperature|See [Enhanced Temperature](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Temperature-Units#converting-enhanced-temperatures)|Yes|
 
 When decoding this value, use byte 3 if it's non-zero. Otherwise, use byte 2. For sending, it appears to be safe to send just byte 3, but this may cause issues with older units.
 
