@@ -18,10 +18,10 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 |4|Operating Mode||No||
 |5|Legacy Target Temperature||||
 |6|Fan||||
-|7|Vane||||
+|7|Vertical Vane||||
 |8|Prohibit Flags||||
 |9|
-|10|
+|10|Horizontal Vane|||
 |11|Target Temperature||||
 |12|
 |13|
