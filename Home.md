@@ -18,4 +18,5 @@ I'm very much looking forward to working with anyone that wants to help improve 
 We're particularly interested in getting packet captures for users with the following hardware configurations:
 
 * Extra indoor/outdoor temperature sensors linked to Kumo Cloud
-* Air handlers *without* horizontal vanes.
+* Connection (0x7B) packets for mini-split units *with* horizontal vanes
+* Any and all information about MHK2 battery state/serial number (as Kumo's API reports it)
