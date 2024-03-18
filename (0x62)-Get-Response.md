@@ -11,6 +11,10 @@ The first byte of this packet represents the command type that is being responde
 
 TODO
 
+## Type 0x04 - Get Error State
+
+TODO
+
 ## Type 0x06 - Get Operation State
 
 > **Note:** This packet's information was pulled from [SwiCago's HeatPump](https://github.com/SwiCago/HeatPump/) library. It has not been observed over the wire without specifically requesting command `0x06`.
