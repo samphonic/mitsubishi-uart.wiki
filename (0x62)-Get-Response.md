@@ -74,6 +74,7 @@ This command returns information about the heat pump's current run status. It is
 |0|CommandType|0x09||
 |3|Status Flags|See Below||A bitmask of flags indicating the heat pump's current status.|
 |4|Actual Fan Speed|See Below||The current stage of the heat pump fan.|
+|5|Auto Mode|0x00 - N/A<br/>0x01 - Cool<br/>0x02 - Heat|No|Current bias for auto mode|
 
 ### Status Flags
 
