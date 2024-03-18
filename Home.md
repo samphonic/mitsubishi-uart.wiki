@@ -19,4 +19,4 @@ We're particularly interested in getting packet captures for users with the foll
 
 * Extra indoor/outdoor temperature sensors linked to Kumo Cloud
 * Connection (0x7B) packets for mini-split units *with* horizontal vanes
-* Any and all information about MHK2 battery state/serial number (as Kumo's API reports it)
+* Packet captures between Kumo and MHK2 units - there's _a lot_ more data (e.g. serial numbers, MHK2 battery state) that don't seem to have a clear notion for where they exist.
