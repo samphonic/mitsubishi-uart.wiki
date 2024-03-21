@@ -73,7 +73,7 @@ This command returns information about the heat pump's current run status. It is
 |---|---|---|---|---|
 |0|CommandType|0x09||
 |3|Status Flags|See Below||A bitmask of flags indicating the heat pump's current status.|
-|4|Actual Fan Speed|See Below||The current stage of the heat pump fan.|
+|4|Actual Fan Speed|See Below||The speed the fan is currently operating at (may be different from fan setting in `0x02`)|
 |5|Auto Mode?|0x00 - N/A<br/>0x01 - Cool<br/>0x02 - Heat<br/>0x40 - ???<br/>0x41 - ???|No|Per swicago lib, idle mode but has other values.|
 
 Example Packets:
