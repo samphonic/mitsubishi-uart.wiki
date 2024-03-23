@@ -108,13 +108,13 @@ These were extracted from Kumo UI, and don't particularly make much sense. It's 
 |5|Super Powerful|
 |6|Super Quiet|
 
-## Type 50
+## Type 0x50
 Unknown, mentioned in Kumo Cloud firmware.
 
-## Type 51
+## Type 0x51
 Unknown, mentioned in Kumo Cloud firmware.
 
-## Type A1
+## Type 0xA1
 
 Unknown, mentioned in Kumo Cloud firmware.
 
@@ -126,7 +126,7 @@ Unknown, mentioned in Kumo Cloud firmware.
 |5|???|
 |6|???|
 
-## Type A2
+## Type 0xA2
 
 Unknown, mentioned in Kumo Cloud firmware.
 
@@ -135,7 +135,7 @@ Unknown, mentioned in Kumo Cloud firmware.
 |0|CommandType|0xA2||
 |3-4|???|||Read as single byte
 
-## Type A9
+## Type 0xA9
 
 Requested by thermostat in a 0x42 packet, response from Kumo in 0x62.
 
@@ -176,7 +176,7 @@ Sample Packets from Kumo:
 [FC 62 01 30 10] a9 1c e1 1b ad 00 01 a4 ad 00 07 00 00 00 00 00 [96]
 ```
 
-## Type AB
+## Type 0xAB
 
 Requested by thermostat in a 0x42 packet, response from Kumo in 0x62. Follows a 0xA9 request/response cycle.
 
