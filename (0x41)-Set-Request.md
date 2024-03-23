@@ -101,7 +101,8 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer. Only sent 
 |---|---|---|---|---|
 |0|?|0xA6|No||
 |1|Flags?|1C|
-|2-3|???|0x0000||Flag 0x01
+|2||00||
+|3||00||
 |4||00||
 |5|% Relative Humidity|0x00 to 0x64 (?)|No||
 |6||00
