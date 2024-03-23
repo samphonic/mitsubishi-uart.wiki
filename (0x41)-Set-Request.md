@@ -122,7 +122,7 @@ Sample Packets:
 [FC.41.01.30.10] A6.1C.00.00.00.30.00.01.00.00.00.00.00.00.00.00 [8B]
 ```
 
-## Type A7
+## Type A7 - MHK2 Identify
 
 This packet is occasionally sent by the MHK2 thermostat, but it doesn't generate a response from the heat pump.  It's possible other systems might actually respond.  The 'Possible Values' below are the only sequence I've seen, but I'll try to catalog others if they show up.  A packet type of `0x41` suggests it's trying to set a setting of some sort, but the lack of response (and amount of bytes filled in) is suspicious.
 
