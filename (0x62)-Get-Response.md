@@ -114,6 +114,9 @@ Unknown, mentioned in Kumo Cloud firmware.
 ## Type 0x51
 Unknown, mentioned in Kumo Cloud firmware.
 
+## Type 0xA0
+Unknown, mentioned in Kumo Cloud firmware.
+
 ## Type 0xA1
 
 Unknown, mentioned in Kumo Cloud firmware.
