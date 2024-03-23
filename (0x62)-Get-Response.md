@@ -108,6 +108,12 @@ These were extracted from Kumo UI, and don't particularly make much sense. It's 
 |5|Super Powerful|
 |6|Super Quiet|
 
+## Type 50
+Unknown, mentioned in Kumo Cloud firmware.
+
+## Type 51
+Unknown, mentioned in Kumo Cloud firmware.
+
 ## Type A1
 
 Unknown, mentioned in Kumo Cloud firmware.
