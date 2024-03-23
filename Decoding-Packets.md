@@ -44,8 +44,3 @@ Get and Set commands use the first byte of the payload to specify the type of ge
 * [[(0x61) Set Response]]
 * [[(0x42) Get Request]]
 * [[(0x62) Get Response]]
-
-The following packet types have not been observed but are suspected to exist:
-
-* [[(0x50) ???]]
-* [[(0x51) ???]]
