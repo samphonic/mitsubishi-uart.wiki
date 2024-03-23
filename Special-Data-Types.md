@@ -1,3 +1,5 @@
+# Temperature Units
+
 The IT Protocol has two separate mechanisms of carrying temperature information over the wire: a limited "legacy" temperature value and a higher-ranged "extended" temperature value. Most (modern?) heat pumps and systems seem to prefer the extended temperature and it is generally safe to only use the legacy temperature if the extended value is missing.
 
 ## Converting Legacy Setpoint Temperatures
@@ -33,3 +35,32 @@ Enhanced temperatures are far simpler to calculate, capable of being converted f
 As many people may have noticed, Home Assistant and other applications taking care of the C-to-F conversion may end up off by a degree. Mitsubishi appears to use a custom lookup table to do these conversions, which has some inconsistencies like 86 F equaling 29.5 C.
 
 It's suspected that this is caused by a limitation in the ability for certain hardware to properly convert units, leading to extremely imprecise rounding. The exact code to get this to work as expected in more sane environments is not currently known.
+
+# Timestamps
+
+Communication between the Kumo Cloud and MHK2 units will include certain timestamps spanned over four bytes. Mitsubishi encodes these in a bitfield in form `YYYYYY mmmm DDDDD HHHHH MMMMMM SSSSSS`
+
+|Bits|Purpose|Notes|
+|----|-------|-----|
+|1-6|Second|
+|7-12|Minute
+|13-17|Hour|
+|18-22|Day of Month|
+|23-26|Month
+|27-32|Year (since 2017)|
+
+Conversions can be done with the following code:
+
+```python
+def to_magic(dt):
+    return (dt.year - 2017) << 26 | (dt.month << 22) | (dt.day << 17) | (dt.hour << 12) | (dt.minute << 6) |  dt.second 
+
+def from_magic(magic):
+    seconds = magic & 63
+    minutes = (magic >> 6) & 63
+    hours = (magic >> 12) & 31
+    days = (magic >> 17) & 31
+    months = (magic >> 22) & 15
+    years = (magic >> 26) + 2017
+    return datetime.datetime(years, months, days, hours, minutes, seconds)
+```
