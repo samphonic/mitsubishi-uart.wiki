@@ -149,7 +149,7 @@ Requested by thermostat in a 0x42 packet, response from Kumo in 0x62.
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
 |0|CommandType|0xA9||
-|1-4|Timestamp|Varies||See [[Timestamps\|Special Data Types#Timestamps]]|
+|1-4|Adapter Timestamp|See [[Timestamps\|Special Data Types#Timestamps]]|||
 |6|???|0x00, 0x01|
 |7|Auto Heat Setpoint|Enhanced Temperature|No||
 |8|Auto Cool Setpoint|Enhanced Temperature|No||
