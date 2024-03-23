@@ -42,11 +42,11 @@ Communication between the Kumo Cloud and MHK2 units will include certain timesta
 
 |Bits|Purpose|Notes|
 |----|-------|-----|
-|1-6|Second|
-|7-12|Minute
-|13-17|Hour|
-|18-22|Day of Month|
-|23-26|Month
+|1-6|Second (0-59)|
+|7-12|Minute (0-59)|
+|13-17|Hour (0-23?)|
+|18-22|Day of Month (1-31)|
+|23-26|Month (1-12)|
 |27-32|Year (since 2017)|
 
 Conversions can be done with the following code:
