@@ -20,7 +20,7 @@ def legacy_to_celsius(data):
 
 It is not known if legacy systems also support fractional values - SWICago's library seems to imply that they do not.
 
-## Legacy Current Temperature
+## Legacy Current Temperatures
 
 A couple packets report/use a special scale for "current temperature". Converting from this to degress Celsius can be done with the formula `8 + data * 0.5`. This temperature is constrained from 8.5 to 32 degrees Celsius.
 
