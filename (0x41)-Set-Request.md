@@ -100,7 +100,7 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer. Only sent 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
 |0|?|0xA6|No||
-|1||1C
+|1|Flags?|1C|
 |2||00
 |3||00
 |4||00
