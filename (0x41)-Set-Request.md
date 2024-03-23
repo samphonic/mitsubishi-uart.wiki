@@ -161,6 +161,14 @@ With a Kumo Cloud unit attached, the MHK2 was sent a [[(0x61) Set Response]] pac
 
 Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
 
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|Command|0x01|Yes|
+|1|Flags|Traditional hex flags|Determines which fields to process|
+|2-5|Thermostat Time (?)|See [[Timestamps\|Special Data Types#Timestamps]]||Flag 0x01
+|8|???|0xAD||Flag 0x08
+|9|???|0xB3||Flag 0x10
+
 Sample Packets:
 ```
 [FC 41 01 30 10] A8 01 1C DD 51 E0 00 00 00 00 00 00 00 00 00 00 [AB]
