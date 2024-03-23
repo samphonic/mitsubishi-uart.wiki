@@ -108,6 +108,27 @@ These were extracted from Kumo UI, and don't particularly make much sense. It's 
 |5|Super Powerful|
 |6|Super Quiet|
 
+## Type A1
+
+Unknown, mentioned in Kumo Cloud firmware.
+
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|CommandType|0xA1||
+|3|???|
+|4|???|
+|5|???|
+|6|???|
+
+## Type A2
+
+Unknown, mentioned in Kumo Cloud firmware.
+
+|Byte|Purpose|Possible Values|Supported by mUART|Notes|
+|---|---|---|---|---|
+|0|CommandType|0xA2||
+|3-4|???|||Read as single byte
+
 ## Type A9
 
 Requested by thermostat in a 0x42 packet, response from Kumo in 0x62.
