@@ -32,6 +32,8 @@ A list of strange/unique transmissions is available at [[Interesting Packets]].
 The heat pump and protocol spec will expect a length of 0x01, 0x02, or 0x10 depending on the packet. Most packets will use a length of 0x10 even when the extra bytes are not relevant.
 
 ### Packets by Type
+* [[(0x50) ???]]
+* [[(0x51) ???]]
 * [[(0x5A) Connect Request]]
 * [[(0x7A) Connect Response]]
 * [[(0x5B) Extended Connect Request]]
