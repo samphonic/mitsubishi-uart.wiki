@@ -141,9 +141,7 @@ This packet is occasionally sent by the MHK2 thermostat, but it doesn't generate
 |10||CB,E7
 |11||0E,3D
 |12||32,B2
-|13||01,00
-|14||00,01
-|15||01,00
+|13-15|Thermostat Firmware Version (?)|||Major/Minor/Revision|
 
 Sample Packets:
 
@@ -163,11 +161,11 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|Command|0x01|Yes|
-|1|Flags|Traditional hex flags|Determines which fields to process|
+|0|Command|0x01|No|
+|1|Flags|Traditional hex flags||Determines which fields to process|
 |2-5|Thermostat Time (?)|See [[Timestamps\|Special Data Types#Timestamps]]||Flag 0x01
-|8|???|0xAD||Flag 0x08
-|9|???|0xB3||Flag 0x10
+|8|Auto Heat Setpoint (?)|0xAD||Flag 0x08
+|9|Auto Cool Setpoint (?)|0xB3||Flag 0x10
 
 Sample Packets:
 ```
