@@ -93,9 +93,11 @@ Seems to correlate (at least partially) with [[0x62/0x09 Get Run Status|(0x62)-G
 |1-2|Update Flags|Traditional hex flags|Partially|Indicates which parameters to update.|
 |3|Filter Reset|0x00: No<br/>0x01: Yes|||Update flag 0x0001|
 
-## Type 0xA6 - Unknown Packet
+## Type 0xA6 - Kumo Sensor Status
 
-Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer. Only sent under certain conditions, unclear what those are yet.
+Sent from the MHK2/RedLink box to a Kumo Cloud unit, captured via logic analyzer. Only sent under certain conditions, unclear what those are yet.
+
+> **NOTE:** The information about this packet is speculative at the moment and should not be used for active implementations. If you have any extra sensor hardware, please reach out or add your packets so that we can investigate further!
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
@@ -106,7 +108,7 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer. Only sent 
 |4||00||
 |5|% Indoor Relative Humidity|0x00 to 0x64 (?)|No|Flag 0x04
 |6|MHK2 Battery State (?)|0x00 to 0x04|No|Flag 0x08|
-|7|Connected Sensor Flags|0x01 - MHK2<br/>0x02 - Outdoor Air Sensor<br/>0x04 - Indoor Air Sensor|Flag 0x10
+|7|Connected Sensor Flags (?)|See below|Flag 0x10
 |8||00
 |9||00
 
@@ -127,11 +129,13 @@ Battery States:
 
 Device Flags:
 
+Unconfirmed, needs validation from people who have relevant hardware.
+
 | Flag | Device  |
 |------|---------|
-| 0x01 | MHK2    |
-| 0x02 | Outdoor |
-| 0x04 | Indoor  |
+| 0x01 | [MHK2](https://mylinkdrive.com/USA/Controls/MHK2?product&categoryName=Controls)/MHK1 (?) |
+| 0x02 | Outdoor Sensor (MOS1?) |
+| 0x04 | [Indoor Sensor](https://mylinkdrive.com/USA/Controls/PAC_USWHS003_TH_1)  |
 
 ## Type 0xA7 - Thermostat Hello
 
