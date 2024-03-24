@@ -38,13 +38,13 @@ It's suspected that this is caused by a limitation in the ability for certain ha
 
 # Timestamps
 
-Communication between the Kumo Cloud and MHK2 units will include certain timestamps spanned over four bytes. Mitsubishi encodes these in a bitfield in form `YYYYYY mmmm DDDDD HHHHH MMMMMM SSSSSS`
+Communication between the Kumo Cloud and MHK2 units will include certain timestamps spanned over four bytes. Mitsubishi encodes these in a bitfield in form `YYYYYY mmmm DDDDD HHHHH MMMMMM SSSSSS`. In the below chart, but 1 is the rightmost.
 
 |Bits|Purpose|Notes|
 |----|-------|-----|
 |1-6|Second (0-59)|
 |7-12|Minute (0-59)|
-|13-17|Hour (0-23?)|
+|13-17|Hour (0-23)|
 |18-22|Day of Month (1-31)|
 |23-26|Month (1-12)|
 |27-32|Year (since 2017)|
