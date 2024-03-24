@@ -11,7 +11,8 @@ I'm very much looking forward to working with anyone that wants to help improve 
 
 ### Developers:
 * [[Decoding Packets]]
-* [[Temperature Units]]
+  * [[Special Data Types]]
+  * [[Interesting Packets]]
 
 ### Requests For Information
 
