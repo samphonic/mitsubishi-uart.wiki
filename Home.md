@@ -18,7 +18,8 @@ I'm very much looking forward to working with anyone that wants to help improve 
 
 We're particularly interested in getting packet captures for users with the following hardware configurations:
 
-* Set Packets (type 0x41 / 0xA6) packets with an extra indoor/outdoor sensor
+* Set Packets (type 0x41 / 0xA6) packets with more hardware configurations
+  * We're specifically interested in users with [MHK1 indoor thermostats](https://mylinkdrive.com/USA/Controls/Remote_Controllers/Legacy_Controls_MandP_Series/MHK1?product), [MOS1 outdoor air/humidity sensors](https://mylinkdrive.com/USA/Controls/Remote_Controllers/Legacy_Controls_MandP_Series/MOS1?product), the [kumo station](https://mylinkdrive.com/USA/Controls/kumo_cloud/kumo_cloud_Devices/PAC_WHS01HC_E?product) (with/without the [outdoor temperature sensor](https://mylinkdrive.com/USA/Controls/kumo_cloud/kumo_cloud_Devices/C7089U1006U?product)), and the [indoor temperature/humidity sensor](https://mylinkdrive.com/USA/Controls/kumo_cloud/kumo_cloud_Devices/PAC_USWHS003_TH_1?product).
   * Please include raw packet data, sensor type, and the current temperature/humidity on the sensor at time of capture!
 * Connection (0x7B) packets for mini-split units *with* horizontal vanes
 * Packet captures between Kumo and MHK2 units - there's _a lot_ more data (e.g. serial numbers, MHK2 battery state) that don't seem to have a clear notion for where they exist.
