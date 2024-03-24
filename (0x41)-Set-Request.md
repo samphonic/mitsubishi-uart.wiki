@@ -150,6 +150,8 @@ def decode_serial(encoded_serial, word_size = 6):
     return result
 ```
 
+The serial number and version fields *may* be missing (returning all zeroes), though reasons for this are currently not well understood.
+
 ## Type 0xA8 
 
 Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
