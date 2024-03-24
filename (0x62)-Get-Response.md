@@ -55,7 +55,7 @@ def convert_two_char(code):
     upper_alpha = "AbEFJLPU"
     lower_alpha = "0123456789ABCDEFOHJLPU"
     
-    return upper_alpha[code >> 5] + lower_alpha[code & 0x1f]
+    return upper_alpha[(code & 0xE0) >> 5] + lower_alpha[code & 0x1f]
 ```
 
 ## Type 0x06 - Get Operation State
