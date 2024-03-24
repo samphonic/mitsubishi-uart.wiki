@@ -122,38 +122,33 @@ Sample Packets:
 [FC.41.01.30.10] A6.1C.00.00.00.30.00.01.00.00.00.00.00.00.00.00 [8B]
 ```
 
-## Type A7 - MHK2 Identify
+## Type 0xA7 - MHK2 Identify
 
-This packet is occasionally sent by the MHK2 thermostat, but it doesn't generate a response from the heat pump.  It's possible other systems might actually respond.  The 'Possible Values' below are the only sequence I've seen, but I'll try to catalog others if they show up.  A packet type of `0x41` suggests it's trying to set a setting of some sort, but the lack of response (and amount of bytes filled in) is suspicious.
+This packet is occasionally sent by the MHK2 thermostat, but only appears to receive a response when the Kumo Cloud is connected.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|?|0xA7|No||
-|1||34
-|2||82
-|3||F2
-|4||C3,CB
-|5||5C,4E
-|6||0C,4C
-|7||08
-|8||CC
-|9||30
-|10||CB,E7
-|11||0E,3D
-|12||32,B2
+|0|Command ID|0xA7|No||
+|1-3|Thermostat Model Number|Varies|||
+|4-12|Thermostat Serial Number|Varies|||Missing the preceding `2`, same as Kumo's API
 |13-15|Thermostat Firmware Version (?)|||Major/Minor/Revision|
 
-Sample Packets:
-
-```
-[FC 41 01 30 10] A7 34 82 F2 C3 5C 0C 08 CC 30 CB 0E 32 01 00 01 [??]
-
-[FC 41 01 30 10] A7 34 82 F2 CB 4E 4C 08 CC 30 E7 3D B2 00 00 00 [F0]
-[FC 41 01 30 10] A7 34 82 F2 CB 4E 4C 08 CC 30 E7 3D B2 01 01 01 [ED]
-[FC 41 01 30 10] A7 34 82 F2 00 00 00 00 00 00 00 00 00 00 00 00 [2F]  // possible fluke?
-```
-
 With a Kumo Cloud unit attached, the MHK2 was sent a [[(0x61) Set Response]] packet in return, with `ResponseCode = 0x00`.
+
+The Model Number and Serial Number fields are packaged in six-bit fields that need to be specifically extracted. Sample code for this is as follows:
+
+```python
+def decode_serial(encoded_serial, word_size = 6):
+    length = math.ceil(encoded_serial.bit_length() / word_size)
+    result = ""
+    
+    for i in reversed(range(0, length)):
+        byte = (encoded_serial >> (word_size * i)) & ((2 ** word_size) - 1)
+        
+        result += chr(byte) if byte > 0x1F else chr(byte + 0x40)
+    
+    return result
+```
 
 ## Type A8 
 
