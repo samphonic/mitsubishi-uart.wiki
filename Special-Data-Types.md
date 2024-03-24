@@ -52,8 +52,13 @@ Communication between the Kumo Cloud and MHK2 units will include certain timesta
 Conversions can be done with the following code:
 
 ```python
-def to_magic(dt):
-    return (dt.year - 2017) << 26 | (dt.month << 22) | (dt.day << 17) | (dt.hour << 12) | (dt.minute << 6) |  dt.second 
+def convert_date_time(dt):
+    return (dt.year - 2017) << 26 | \
+           (dt.month << 22) | \
+           (dt.day << 17) | \
+           (dt.hour << 12) | \
+           (dt.minute << 6) | \
+           (dt.second)
 
 def from_magic(magic):
     seconds = magic & 63
