@@ -69,3 +69,20 @@ def from_magic(magic):
     years = (magic >> 26) + 2017
     return datetime.datetime(years, months, days, hours, minutes, seconds)
 ```
+
+# Function Settings
+
+Packet command types `0x1F` to 0x22` will encode function information in another bit-packed field, where the first five bits are the setting code and the final three bits are the setting value, e.g. `CCCCC VVV`.
+
+```python3
+# assumes `data` is an array of bytes
+def decode_setting(data):
+    result = {}
+    
+    for b in data:
+        result[(b & 0x7C) >> 2] = b & 0x03
+    
+    return result
+```
+
+Function codes are constrained between 0 to 31, and values are constrained between 0 and 3. A value of 0 does not appear to be valid for any settings per the MHK2 install manual, so this may be a special indicator to not change a specific setting. More research will be required. 
