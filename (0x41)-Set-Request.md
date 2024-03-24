@@ -159,8 +159,12 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
 |0|Command|0x01|No|
 |1|Flags|Traditional hex flags||Determines which fields to process|
 |2-5|Thermostat Time (?)|See [[Timestamps\|Special Data Types#Timestamps]]||Flag 0x01
-|8|Auto Heat Setpoint (?)|0xAD||Flag 0x08
-|9|Auto Cool Setpoint (?)|0xB3||Flag 0x10
+|6|???|0x00, 0x01||Flag 0x02
+|7|???|0x00, 0x01, 0x02||Flag 0x04
+|8|Auto Heat Setpoint (?)|Varies||Flag 0x08<br/>Resets if invalid (?)
+|9|Auto Cool Setpoint (?)|Varies||Flag 0x10<br/>Resets if invalid (?)
+|10|???|0x00, 0x01||Flag 0x20
+|11|???|0x00, 0x01||Flag 0x40
 
 Sample Packets:
 ```
