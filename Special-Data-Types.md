@@ -72,7 +72,7 @@ def from_magic(magic):
 
 # Function Settings
 
-Packet command types `0x1F` to 0x22` will encode function information in another bit-packed field, where the first five bits are the setting code and the final three bits are the setting value, e.g. `CCCCC VVV`.
+Packet command types `0x1F` to `0x22` will encode function information in another bit-packed field, where the first five bits are the setting code and the final three bits are the setting value, e.g. `CCCCC VVV`.
 
 ```python3
 # assumes `data` is an array of bytes
