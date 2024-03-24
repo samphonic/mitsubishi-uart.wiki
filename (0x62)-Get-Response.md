@@ -48,7 +48,7 @@ This packet has not been observed over the wire yet. It seems likely there's a f
 
 Certain error codes have a textual representation at https://app.kumocloud.com/json/fault-codes.json. The two-character code needs to be mapped from hex to a specific display format (TODO: link sample code to do that here).
 
-The two-character-code will need to be converted from hex into a human-readable format, which may be done using the following sample code:
+The two-character-code will need to be converted from hex into a human-readable format, which may be done using the following sample code (n.b. requires validation):
 
 ```python
 def convert_two_char(code):
