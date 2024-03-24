@@ -11,7 +11,7 @@ The first byte of this packet is the command type, which is used as a disambigua
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|Command|0x01|Yes|
+|0|Command Type|0x01|Yes|
 |1-2|Update Flags|Traditional hex flags|Partially|Indicates which parameters to update.|
 |3|Power|0x00: Off<br/>0x01: On<br>0x02: Test Mode|No|Update flag 0x0001|
 |4|Operating Mode|See below|No|Update flag 0x0002|
@@ -70,7 +70,7 @@ Appear to lock out certain settings on the MHK?
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|Command|0x07|Yes||
+|0|Command Type|0x07|Yes||
 |1|Flags|0x00 Use Internal<br/>0x01 Remote Temp|Yes|
 |2|Remote Temperature|See [[Legacy Current Temperatures\|Special Data Types#Legacy Current Temperatures]]|?|
 |3|Extended Remote Temperature|See [[Enhanced Temperatures\|Special Data Types#Enhanced Temperatures]]|Yes|
@@ -89,7 +89,7 @@ Seems to correlate (at least partially) with [[0x62/0x09 Get Run Status|(0x62)-G
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|Command|0x01|Yes|
+|0|Command Type|0x01|Yes|
 |1-2|Update Flags|Traditional hex flags|Partially|Indicates which parameters to update.|
 |3|Filter Reset|0x00: No<br/>0x01: Yes|||Update flag 0x0001|
 
@@ -99,7 +99,7 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer. Only sent 
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|?|0xA6|No||
+|0|Command Type|0xA6|No||
 |1|Flags?|1C|
 |2||00||
 |3||00||
@@ -156,7 +156,7 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|Command|0x01|No|
+|0|Command Type|0xA8|No|
 |1|Flags|Traditional hex flags||Determines which fields to process|
 |2-5|Thermostat Time (?)|See [[Timestamps\|Special Data Types#Timestamps]]||Flag 0x01
 |6|???|0x00, 0x01||Flag 0x02
@@ -193,22 +193,9 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
-|0|?|0xAA|No||
-|1||01
-|2||00
-|3||00
-|4||00
-|5||00
-|6||00
-|7||00
-|8||00
-|9||00
-|10||00
-|11||00
-|12||00
-|13||00
-|14||00
-|15||00
+|0|Command Type|0xAA|No||
+|1|???|0x00, 0x01
+|2-5|???|0x00000000||Position unconfirmed 
 
 Sample Packets:
 ```
