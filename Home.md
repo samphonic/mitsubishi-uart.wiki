@@ -18,7 +18,8 @@ I'm very much looking forward to working with anyone that wants to help improve 
 
 We're particularly interested in getting packet captures for users with the following hardware configurations:
 
-* Extra indoor/outdoor temperature sensors linked to Kumo Cloud
+* Set Packets (type 0x41 / 0xA6) packets with an extra indoor/outdoor sensor
+  * Please include raw packet data, sensor type, and the current temperature/humidity on the sensor at time of capture!
 * Connection (0x7B) packets for mini-split units *with* horizontal vanes
 * Packet captures between Kumo and MHK2 units - there's _a lot_ more data (e.g. serial numbers, MHK2 battery state) that don't seem to have a clear notion for where they exist.
     * Packets while the MHK2 has a low battery
