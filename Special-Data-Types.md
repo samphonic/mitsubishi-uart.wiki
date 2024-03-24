@@ -85,4 +85,6 @@ def decode_setting(data):
     return result
 ```
 
-Function codes are constrained between 0 to 31, and values are constrained between 0 and 3. A value of 0 does not appear to be valid for any settings per the MHK2 install manual, so this may be a special indicator to not change a specific setting. More research will be required. 
+Function codes are constrained between 0 to 31, and values are constrained between 0 and 3. A full list of functions (and what they control) is available in [the MHK2 manual](https://mylinkdrive.com/USA/Controls/MHK2?product&categoryName=Controls) as well as the manual(s) for relevant indoor units.
+
+A value of `0` appears to indicate a special "use default" value, but this has not yet been confirmed.
