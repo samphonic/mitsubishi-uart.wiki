@@ -87,6 +87,6 @@ def decode_setting(data):
     return result
 ```
 
-Function codes are constrained between 1 to 31, and values are constrained between 0 and 3. A full list of functions (and what they control) is available in [the MHK2 manual](https://mylinkdrive.com/USA/Controls/MHK2?product&categoryName=Controls) as well as the manual(s) for relevant indoor units.
+Function codes are constrained between 1 to 31, and values are constrained between 0 and 3. A full list of functions (and what they control) is available in [the MHK2 manual](https://mylinkdrive.com/USA/Controls/MHK2?product&categoryName=Controls) as well as the manual(s) for relevant indoor units. Note that some systems will shift their codespace up to 100 to 131, though this does not appear to actually cause any semantic difference.
 
 A value of `0` appears to indicate a special "use default" value, but this has not yet been confirmed.
