@@ -104,23 +104,34 @@ Sent from the MHK2 to a Kumo Cloud unit, captured via logic analyzer. Only sent 
 |2||00||
 |3||00||
 |4||00||
-|5|% Relative Humidity|0x00 to 0x64 (?)|No||
-|6||00
-|7||01
+|5|% Indoor Relative Humidity|0x00 to 0x64 (?)|No|Flag 0x04
+|6|MHK2 Battery State (?)|0x00 to 0x04|No|Flag 0x08|
+|7|Connected Sensor Flags|0x01 - MHK2<br/>0x02 - Outdoor Air Sensor<br/>0x04 - Indoor Air Sensor|Flag 0x10
 |8||00
 |9||00
-|10||00
-|11||00
-|12||00
-|13||00
-|14||00
-|15||00
 
 Sample Packets:
 ```
 [FC.41.01.30.10] A6.1C.00.00.00.34.00.01.00.00.00.00.00.00.00.00 [87]  // captured twice with logic analyzer 
 [FC.41.01.30.10] A6.1C.00.00.00.30.00.01.00.00.00.00.00.00.00.00 [8B]
 ```
+Battery States:
+
+| Value | Meaning  |
+|-------|----------|
+| 0x0   | OK       |
+| 0x1   | Low      |
+| 0x2   | Critical |
+| 0x3   | Replace  |
+| 0x4   | Unknown  |
+
+Device Flags:
+
+| Flag | Device  |
+|------|---------|
+| 0x01 | MHK2    |
+| 0x02 | Outdoor |
+| 0x04 | Indoor  |
 
 ## Type 0xA7 - Thermostat Hello
 
