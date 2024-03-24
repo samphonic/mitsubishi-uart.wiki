@@ -117,7 +117,8 @@ Sample Packets:
 [FC.41.01.30.10] A6.1C.00.00.00.34.00.01.00.00.00.00.00.00.00.00 [87]  // captured twice with logic analyzer 
 [FC.41.01.30.10] A6.1C.00.00.00.30.00.01.00.00.00.00.00.00.00.00 [8B]
 ```
-Battery States:
+
+### Battery States
 
 | Value | Meaning  |
 |-------|----------|
@@ -127,7 +128,7 @@ Battery States:
 | 0x3   | Replace  |
 | 0x4   | Unknown  |
 
-Device Flags:
+### Device Flags
 
 Unconfirmed, needs validation from people who have relevant hardware.
 
