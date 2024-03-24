@@ -131,7 +131,7 @@ This packet is occasionally sent by the MHK2 thermostat, but only appears to rec
 |0|Command ID|0xA7|No||
 |1-3|Thermostat Model Number|Varies|||
 |4-12|Thermostat Serial Number|Varies|||Missing the preceding `2`, same as Kumo's API
-|13-15|Thermostat Firmware Version|||Major/Minor/Revision|
+|13-15|Thermostat Firmware Version|Varies||Major/Minor/Revision|
 
 With a Kumo Cloud unit attached, the MHK2 was sent a [[(0x61) Set Response]] packet in return, with `ResponseCode = 0x00`.
 
