@@ -122,9 +122,9 @@ Sample Packets:
 [FC.41.01.30.10] A6.1C.00.00.00.30.00.01.00.00.00.00.00.00.00.00 [8B]
 ```
 
-## Type 0xA7 - MHK2 Identify
+## Type 0xA7 - Thermostat Hello
 
-This packet is occasionally sent by the MHK2 thermostat, but only appears to receive a response when the Kumo Cloud is connected.
+This packet is occasionally sent by the MHK2 thermostat, but only appears to receive a response when the Kumo Cloud is connected. When the MHK2 is attached to a Kumo Cloud, a [[(0x61) Set Response]] packet will be sent in return.
 
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
@@ -132,8 +132,6 @@ This packet is occasionally sent by the MHK2 thermostat, but only appears to rec
 |1-3|Thermostat Model Number|Varies|||
 |4-12|Thermostat Serial Number|Varies|||Missing the preceding `2`, same as Kumo's API
 |13-15|Thermostat Firmware Version|Varies||Major/Minor/Revision|
-
-With a Kumo Cloud unit attached, the MHK2 was sent a [[(0x61) Set Response]] packet in return, with `ResponseCode = 0x00`.
 
 The Model Number and Serial Number fields are packaged in six-bit fields that need to be specifically extracted. Sample code for this is as follows:
 
