@@ -120,14 +120,13 @@ Sent from the MHK2/RedLink box to a Kumo Cloud unit, captured via logic analyzer
 |---|---|---|---|---|
 |0|Command Type|0xA6|No||
 |1|Flags?|1C|
-|2||00||
-|3||00||
-|4||00||
+|2-3|???|0x00||Flag 0x01 (?)
+|4|???|00||Flag 0x02 (?)
 |5|% Indoor Relative Humidity|0x00 to 0x64 (?)|No|Flag 0x04
 |6|MHK2 Battery State (?)|0x00 to 0x04|No|Flag 0x08|
-|7|Connected Sensor Flags (?)|See below|Flag 0x10
-|8||00
-|9||00
+|7|Connected Sensor Flags (?)|See below||Flag 0x10
+|8|???|00||Flag 0x20
+|9|???|00||Flag 0x40
 
 Sample Packets:
 ```
