@@ -21,7 +21,7 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 |7|Vertical Vane||||
 |8|Prohibit Flags||||
 |9|
-|10|Horizontal Vane|||
+|10|Horizontal Vane|0x83 (?)||
 |11|Target Temperature||||
 |12|
 |13|
