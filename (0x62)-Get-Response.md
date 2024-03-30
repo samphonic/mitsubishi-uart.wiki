@@ -44,7 +44,7 @@ This packet has not been observed over the wire yet. It seems likely there's a f
 |---|---|---|---|---|
 |0|CommandType|0x04|No|
 |4-5|Error Code|0x8000|No|0x8000 is "all clear", other values TBD|
-|6|Two Character Code|0x00|No|User-friendly (?) error code<br/>0x00 is "all clear"|
+|6|Two Character Code|0x00|No|User-friendly (?) error code<br/>0x00 (`A0`) is "all clear"|
 
 Certain error codes have a textual representation at https://app.kumocloud.com/json/fault-codes.json. The two-character code needs to be mapped from hex to a specific display format (TODO: link sample code to do that here).
 
