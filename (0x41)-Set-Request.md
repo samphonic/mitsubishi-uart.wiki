@@ -49,11 +49,11 @@ Supported fan modes can be extracted from the [[(0x7B) Extended Connect Response
 |Value|Name|
 |-----|----|
 |0|Auto|
-|1|Very Low|
+|1|Quiet|
 |2|Low|
 |3|Medium|
-|4|High|
-|5|Very High|
+|5|High|
+|6|Very High|
 
 ### Prohibit Flags
 
