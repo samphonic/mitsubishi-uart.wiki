@@ -39,6 +39,8 @@ The first byte of this packet is the command type, which is used as a disambigua
 |9|i-see Heat|Cannot be set|
 |10|i-see Dry|Cannot be set|
 |11|i-see Cool|Cannot be set|
+|33|Auto Heat|Cannot be set, Kumo only?|
+|35|Auto Cool|Cannot be set, Kumo only?|
 
 The precise purpose for the i-see flags is currently unknown. It is *likely* safe to use `iSee` as a byte if `(mode / 0x08 == 1)`, with the actual mode as `mode % 0x08`, but this is not confirmed.
 
