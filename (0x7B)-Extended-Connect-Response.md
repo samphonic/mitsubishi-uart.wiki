@@ -66,3 +66,7 @@ The exact mapping as to fan speed names is currently unclear, though the below m
 ```
 
 Note that these values *may not* correspond with the actual numbers provided to the fan system - verification of this will need to be done!
+
+|Model Number|Fan Speed Value|Supported Modes|
+|---|---|---|
+|SVZ-KP30NA|3|0x02 (Low), 0x03 (Medium), 0x05 (High)
