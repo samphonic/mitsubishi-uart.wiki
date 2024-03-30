@@ -69,4 +69,4 @@ Note that these values *may not* correspond with the actual numbers provided to 
 
 |Model Number|Fan Speed Value|Supported Modes|
 |---|---|---|
-|SVZ-KP30NA|3|0x02 (Low), 0x03 (Medium), 0x05 (High)
+|SVZ-KP30NA|3|0x02 (Low)<br/>0x03 (Medium)<br/>0x05 (High)
