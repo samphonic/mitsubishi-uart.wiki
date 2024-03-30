@@ -16,7 +16,7 @@ A response to an extended connect request, as sent in a [[(0x5B) Extended Connec
 |8|0x02|Fan function disabled (if true)|
 |8|0x04|Has extended temperature range|
 |8|0x08|Fan Bit B|
-|8|0x10|Automatic Fan Speed support|
+|8|0x10|Automatic Fan Speed disabled (if true)|
 |8|0x20|Installer Settings (Function) support|
 |8|0x40|Test Mode support|
 |8|0x80|Supports dry temperature|
