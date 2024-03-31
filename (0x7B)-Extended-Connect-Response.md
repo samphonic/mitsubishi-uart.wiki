@@ -57,7 +57,7 @@ The exact mapping as to fan speed names is currently unclear, though the below m
 
 ```python3
 {
-    1: ["HIGH"],
+    1: ["ON"],
     2: ["LOW", "HIGH"],
     3: ["LOW", "MEDIUM", "HIGH"],
     4: ["LOW", "MEDIUM", "HIGH", "VERY_HIGH"]
