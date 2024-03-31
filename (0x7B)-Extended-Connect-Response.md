@@ -65,9 +65,13 @@ The exact mapping as to fan speed names is currently unclear, though the below m
 }
 ```
 
-Note that these values *may not* correspond with the actual numbers provided to the fan system - verification of this will need to be done!
+Note that these values *may not* correspond with the actual numbers provided to the fan system - verification will need to be done.
 
-|Model Number|Fan Speed Value|Supported Modes|
+Known fan speed values (and model numbers associated with certain fan speed values) are below:
+
+|Fan Speed Value|Model Numbers|Supported Modes|
 |---|---|---|
-|SVZ-KP30NA|3|0x02 (Low)<br/>0x03 (Medium)<br/>0x05 (High)
-|MSZ-GS12NA|5|0x00 (Auto)<br/>0x01 (Quiet)<br/>0x02 (Low)<br/>0x03 (Medium)<br/>0x05 (High)<br/>0x06 (Very High)
+|3|SVZ-KP30NA|0x02 (Low)<br/>0x03 (Medium)<br/>0x05 (High)
+|5|MSZ-GS12NA|0x00 (Auto)<br/>0x01 (Quiet)<br/>0x02 (Low)<br/>0x03 (Medium)<br/>0x05 (High)<br/>0x06 (Very High)
+
+![image](https://github.com/Sammy1Am/mitsubishi-uart/assets/5192145/ffed7a33-2eb9-4d34-83e0-924df8ac5642)
