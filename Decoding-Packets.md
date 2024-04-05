@@ -1,19 +1,4 @@
-Packets sent on Mitsubishi's CN105 port seem to follow a general structure, but the specific content is still not entirely well mapped out.  Eventually I'm hoping to have this wiki compile all the known information, but for now here are several sources of packet data:
-
-### Other Data Sources
-
-* **[SwiCago/HeatPump](https://github.com/SwiCago/HeatPump)** - This is the canonical reference for CN105 control for now, and is probably one of the most documented systems to date. 
-    * [Issue #39](https://github.com/SwiCago/HeatPump/issues/39) contains a list of packets that have been discovered by the community. 
-    * There's also [a chat room](https://app.gitter.im/#/room/#Mitsubishi-Heat-Pump_Lobby:gitter.im) for this that's reasonably active.
-* **[m000c400/Mitsubishi-CN105-Protocol-Decode](https://github.com/m000c400/Mitsubishi-CN105-Protocol-Decode)** - Reference for Ecodan/Hot Water Heat Pump Systems
-    * Also has [a chat room](https://app.gitter.im/#/room/#Mitsubishi-CN105-Protocol-Decode_community:gitter.im) available.
-    * Doesn't focus much on heaters (protocol identifier `0x027A`), but still helpful as a systems reference even if packets aren't applicable.
-* **[akamali/mitsubishi_heatpump_emulator](https://github.com/akamali/mitsubishi_heatpump_emulator)** - A relatively feature-filled emulator for CN105 heat pumps; useful for debugging and contains some other interesting research.
-* **[akamali/mhk1_mqtt](https://github.com/akamali/mhk1_mqtt)** - Another ready-to-use library with support for MHK1 passthrough.
-* **[dlarrick/pykumo](https://github.com/dlarrick/pykumo)** - A library for interfacing with Kumo Cloud. Useful for data association purposes.
-* **[echavet/MitsubishiCN105ESPHome](https://github.com/echavet/MitsubishiCN105ESPHome)** - Another ESPHome library with some extra findings.
-
----
+Packets sent on Mitsubishi's CN105 port seem to follow a general structure, but the specific content is still not entirely well mapped out.  Eventually I'm hoping to have this wiki compile all the known information, but quite a bit of data is available nonetheless.
 
 All packets have a 5 byte header at the beginning, and a 1 byte checksum at the end.  Most packets seem to have a paired request/response structure.
 
@@ -44,3 +29,28 @@ Get and Set commands use the first byte of the payload to specify the type of ge
 * [[(0x61) Set Response]]
 * [[(0x42) Get Request]]
 * [[(0x62) Get Response]]
+
+---
+
+### Related Repos
+
+This repository is far from the only one working on CN105 protocol hacking. The below repositories contain different implementations, sample code, feature sets, or known capabilities.
+
+* **[SwiCago/HeatPump](https://github.com/SwiCago/HeatPump)** - This is the canonical reference for CN105 control for now, and is probably one of the most documented systems to date. 
+    * [Issue #39](https://github.com/SwiCago/HeatPump/issues/39) contains a list of packets that have been discovered by the community. 
+    * There's also [a chat room](https://app.gitter.im/#/room/#Mitsubishi-Heat-Pump_Lobby:gitter.im) for this that's reasonably active.
+* **[m000c400/Mitsubishi-CN105-Protocol-Decode](https://github.com/m000c400/Mitsubishi-CN105-Protocol-Decode)** - Reference for Ecodan/Hot Water Heat Pump Systems
+    * Also has [a chat room](https://app.gitter.im/#/room/#Mitsubishi-CN105-Protocol-Decode_community:gitter.im) available.
+    * Doesn't focus much on heaters (protocol identifier `0x027A`), but still helpful as a systems reference even if packets aren't applicable.
+* **[akamali/mitsubishi_heatpump_emulator](https://github.com/akamali/mitsubishi_heatpump_emulator)** - A relatively feature-filled emulator for CN105 heat pumps; useful for debugging and contains some other interesting research.
+* **[akamali/mhk1_mqtt](https://github.com/akamali/mhk1_mqtt)** - Another ready-to-use library with support for MHK1 passthrough.
+* **[dlarrick/pykumo](https://github.com/dlarrick/pykumo)** - A library for interfacing with Kumo Cloud. Useful for data association purposes.
+* **[echavet/MitsubishiCN105ESPHome](https://github.com/echavet/MitsubishiCN105ESPHome)** - Another ESPHome library with some extra findings.
+
+### More Esoteric Information
+
+As part of reverse engineering these units (especially within the context of getting the MHK2 to work) some extra data sources of interest have been found. These tend to be more complex to use or are more questionable, but may be useful nonetheless.
+
+* The (uglified) JavaScript code available at https://app.kumocloud.com/ exposes some interesting information as well as names of various key services. Note, however, that this code works far more with the Kumo side of things and may not contain information useful for raw IT protocol decoding.
+* Firmware versions 02.01.04 and 02.16.12 for the PAC-USWHS002-WF-2 unit have been extracted from the device flash and are available for analysis. "Fake flash" dumps and firmware information are available in Swicago's Gitter room. Note that only static analysis may be performed on these devices - MEHVAC has appeared to (mostly) properly secure their devies, so typical reverse engineering methods do not work.
+* Data can be captured over the wire using a logic analyzer capable of decoding UART signals at 2400 baud/8E1. It is also possible to use the mitsubishi-uart project in passive mode to log captured packets.
