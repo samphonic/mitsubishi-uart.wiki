@@ -25,3 +25,4 @@ We're particularly interested in getting packet captures for users with the foll
 * Packet captures between Kumo and MHK2 units - there's _a lot_ more data (e.g. serial numbers, MHK2 battery state) that don't seem to have a clear notion for where they exist.
     * Packets while the MHK2 has a low battery
     * Packets when a `{"c":{}}` request is sent to the Kumo Cloud local API
+* Intensis reports that the horizontal vane has an "auto" mode, but this has not been seen on any OEM hardware or remotes. Information as to whether this actually exists (and appropriate packet captures) would be welcome.
