@@ -36,6 +36,15 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 |3|Current Legacy Temperature|See [Legacy Current Temperature](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Temperature-Units#converting-legacy-current-temperature)|||
 |6|Current Temperature|See [Enhanced Temperature](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Temperature-Units#converting-enhanced-temperatures)|||
 
+Sample Packets:
+
+```
+[FC.62.01.30.10]03.00.00.0C.00.92.AC.00.00.00.00.00.00.00.00.00 10  // SVZ-KP30NA, from MHK2
+
+[FC.62.01.30.10]03.00.00.0F.00.92.B2.B6.FE.42.00.01.59.7A.00.00 3D  // MSZ-GS12NA
+[FC.62.01.30.10]03.00.00.09.00.92.A7.A7.FE.42.00.01.59.7B.00.00 5C
+```
+
 ## Type 0x04 - Get Error State
 
 This packet has not been observed over the wire yet. It seems likely there's a flag somewhere in a standard packet to inform the MHK2/Kumo to request error information? 
