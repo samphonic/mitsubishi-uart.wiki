@@ -27,6 +27,12 @@ The first byte of this packet is the command type, which is used as a disambigua
 |14|Target Temperature|Varies<br/>See [[Temperature Units\|Special Data Types#Temperature Units]]||Update Flag 0x0004.<br />Takes priority over legacy temperature|
 |15|
 
+Sample Packets:
+
+```
+[FC.41.01.30.10]01.07.00.01.01.00.FF.01.00.00.00.00.00.00.AE.00 C6 // dual setpoint - heat 73, cool 78, current 73
+```
+
 ### Operation Modes
 
 |Value|Name|Notes|
