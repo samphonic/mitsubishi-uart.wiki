@@ -101,8 +101,8 @@ Example Packets:
 |---|-------|------------------|-----|
 |0x01|Filter||The filter needs to be serviced.|
 |0x02|Defrost||The outdoor unit is in a defrost cycle.|
-|0x04|HotAdjust||The system is preheating.|
-|0x08|Standby||The unit is in standby mode (another unit is requesting the opposite mode).|
+|0x04|HotAdjust||The system is preheating for a HEAT call.|
+|0x08|Standby||The unit is in standby mode (another unit with priority is requesting a conflicting mode).|
 
 ### Actual Fan Speeds
 
