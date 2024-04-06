@@ -46,7 +46,7 @@ Bytes 6 and 7 are particularly confusing. First off, byte 7 is not sent by all u
 Sample Packets:
 
 ```
-[FC.62.01.30.10]03.00.00.0C.00.92.AC.00.00.00.00.00.00.00.00.00 10  // SVZ-KP30NA, from MHK2
+[FC.62.01.30.10]03.00.00.0C.00.92.AC.00.00.00.00.00.00.00.00.00 10  // SVZ-KP30NA
 
 [FC.62.01.30.10]03.00.00.0F.00.92.B2.B6.FE.42.00.01.59.7A.00.00 3D  // MSZ-GS12NA
 [FC.62.01.30.10]03.00.00.09.00.92.A7.A7.FE.42.00.01.59.7B.00.00 5C
@@ -94,6 +94,13 @@ This command returns diagnostic (?) information about the heat pump's operating 
 |0|CommandType|0x06||
 |3|CompressorFrequency|Variable|Yes|The current compressor frequency in Hertz. Not supported/reported by all units.|
 |4|Operating|0x00, 0x01|Yes|A boolean indicating whether the heat pump is operating.|
+
+Sample Packets:
+
+```
+[FC.62.01.30.10]06.00.00.00.01.00.00.00.00.00.00.00.00.00.00.00 56  // SVZ-KP30NA
+[FC.62.01.30.10]06.00.00.00.00.00.00.00.78.00.00.42.00.00.00.00 9D  // MSZ-GS12NA
+```
 
 ## Type 0x09 - Get Run Status
 
