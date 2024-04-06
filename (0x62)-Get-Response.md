@@ -34,14 +34,14 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 |---|---|---|---|---|
 |0|Command|0x03|Yes|
 |3|Current Legacy Temperature|See [[Legacy Current Temperatures\|Special Data Types#Legacy Current Temperatures]]|||
-|5|???|0x92, 0x8A, 0x88||*Possibly* outdoor temperature, rounded to nearest whole °C|
+|5|Outdoor Unit Temperature|See [[Enhanced Temperatures\|Special Data Types#Enhanced Temperatures]]||Rounded to nearest whole °C|
 |6|Current Temperature|See [[Enhanced Temperatures\|Special Data Types#Enhanced Temperatures]]|||
 |7|???|See [[Enhanced Temperatures\|Special Data Types#Enhanced Temperatures]]||Claimed to be the most recent value, but observations do not match that.|
 |8|???|0x00, 0xFE||||
 |9|???|0x42, 0x00||||
 |11-13|Timestamp?|Scalar||Appears to be minutes since an unknown event.<br/>Not sent for all unit types.|
 
-Bytes 6 and 7 are particularly confusing. First off, byte 7 is not sent by all units. SwiCago's thread has identified Byte 7 to be the "most recent" reading, while Byte 6 is the last reading. While this works for external temperature sensors, it does not work for the internal sensor - see below sample packet where it goes from 0xA9 to 0xAC and completely ignores the 0xB0). 
+Bytes 6 and 7 are particularly confusing. First off, byte 7 is not sent by all units. SwiCago's thread has identified Byte 7 to be the "most recent" reading, while Byte 6 is the last reading. While this works for external temperature sensors, it does not work for the internal sensor - see below sample packet where it goes from 0xA9 to 0xAC and completely ignores the 0xB0). Kumo's code claims that byte 6 is `room_temp_a`, and does not use byte 7 at all.
 
 Sample Packets:
 
