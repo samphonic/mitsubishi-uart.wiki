@@ -34,7 +34,7 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 |---|---|---|---|---|
 |0|Command|0x03|Yes|
 |3|Current Legacy Temperature|See [[Legacy Current Temperatures\|Special Data Types#Legacy Current Temperatures]]|||
-|5|???|0x92, 0x8A, 0x88||||
+|5|???|0x92, 0x8A, 0x88||*Possibly* outdoor temperature, rounded to nearest whole °C|
 |6|Current Temperature|See [[Enhanced Temperatures\|Special Data Types#Enhanced Temperatures]]|||
 |7|???|See [[Enhanced Temperatures\|Special Data Types#Enhanced Temperatures]]||Claimed to be a past value, but observations do not match that.|
 |8|???|0x00, 0xFE||||
