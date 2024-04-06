@@ -46,6 +46,7 @@ This repository is far from the only one working on CN105 protocol hacking. The 
 * **[akamali/mhk1_mqtt](https://github.com/akamali/mhk1_mqtt)** - Another ready-to-use library with support for MHK1 passthrough.
 * **[dlarrick/pykumo](https://github.com/dlarrick/pykumo)** - A library for interfacing with Kumo Cloud. Useful for data association purposes.
 * **[echavet/MitsubishiCN105ESPHome](https://github.com/echavet/MitsubishiCN105ESPHome)** - Another ESPHome library with some extra findings.
+* **[vilppuvuorinen/pymelcloud](https://github.com/vilppuvuorinen/pymelcloud)** - A library for interfacing via MELCloud, which is now defunct (?). May contain extra findings or data associations.
 
 ### More Esoteric Information
 
