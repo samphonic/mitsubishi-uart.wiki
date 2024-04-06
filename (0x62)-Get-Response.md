@@ -107,6 +107,8 @@ This command returns diagnostic (?) information about the heat pump's operating 
 |0|CommandType|0x06||
 |3|CompressorFrequency|Variable|Yes|The current compressor frequency in Hertz. Not supported/reported by all units.|
 |4|Operating|0x00, 0x01|Yes|A boolean indicating whether the heat pump is operating.|
+|8|???|0x00, 0x78|No||
+|11|???|0x00, 0x42|No||
 
 Sample Packets:
 
