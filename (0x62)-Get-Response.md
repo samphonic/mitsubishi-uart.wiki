@@ -151,17 +151,17 @@ Example Packets:
 
 ### Actual Fan Speeds
 
-These were extracted from Kumo UI, and don't particularly make much sense. It's unclear if "Super Quiet" is below or above "Very Low", for example.
+These were extracted from Kumo UI, and don't particularly make much sense. It's unclear if "Super Quiet" is below or above "Very Low", for example. It's also unclear how these map to setting fan speeds (though a preliminary mapping is below). Active research about these values is currently being tracked as part of [Issue #27](https://github.com/Sammy1Am/mitsubishi-uart/issues/27)).
 
-|Value|Name|
-|-----|----|
-|0|Off|
-|1|Very Low|
-|2|Quiet|
-|3|Low|
-|4|Powerful|
-|5|Super Powerful|
-|6|Super Quiet|
+|Value|Name|Observed Set Speeds|
+|----|----|----|
+|0|Off|Off
+|1|Very Low|Not observed|
+|2|Quiet|Low|
+|3|Low|Medium|
+|4|Powerful|High|
+|5|Super Powerful|Powerful|
+|6|Super Quiet|Quiet|
 
 ## Type 0x20 and 0x22 - Get Functions
 
