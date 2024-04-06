@@ -33,8 +33,13 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 |Byte|Purpose|Possible Values|Supported by mUART|Notes|
 |---|---|---|---|---|
 |0|Command|0x03|Yes|
-|3|Current Legacy Temperature|See [Legacy Current Temperature](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Temperature-Units#converting-legacy-current-temperature)|||
-|6|Current Temperature|See [Enhanced Temperature](https://github.com/Sammy1Am/mitsubishi-uart/wiki/Temperature-Units#converting-enhanced-temperatures)|||
+|3|Current Legacy Temperature|See [[Legacy Current Temperatures\|Special Data Types#Legacy Current Temperatures]]|||
+|5|???|0x92, 0x8A, 0x88||||
+|6|Current Temperature|See [[Enhanced Temperatures\|Special Data Types#Enhanced Temperatures]]|||
+|7|???|See [[Enhanced Temperatures\|Special Data Types#Enhanced Temperatures]]||Claimed to be a past value, but observations do not match that.|
+|8|???|0x00, 0xFE||||
+|9|???|0x42, 0x00||||
+|11-13|Timestamp?|Scalar||Appears to be minutes since an unknown event.<br/>Not sent for all unit types.|
 
 Sample Packets:
 
