@@ -23,7 +23,7 @@ The first byte of this packet is the command type, which is used as a disambigua
 |10|
 |11|Prohibit Flags|See below||Update Flag 0x0040|
 |12|
-|13|Horizontal Vane|0x01: Full Left<br/>0x02: Left<br/>0x03: Center<br/>0x04: Right<br/>0x05: Full Right<br/>0x08: Split<br/>0x0C: Swing||Update Flag 0x0100|
+|13|Horizontal Vane|0x00: Auto<br/>0x01: Full Left<br/>0x02: Left<br/>0x03: Center<br/>0x04: Right<br/>0x05: Full Right<br/>0x08: Split<br/>0x0C: Swing||Update Flag 0x0100|
 |14|Target Temperature|Varies<br/>See [[Temperature Units\|Special Data Types#Temperature Units]]||Update Flag 0x0004.<br />Takes priority over legacy temperature|
 |15|
 
