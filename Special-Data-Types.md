@@ -22,9 +22,9 @@ It is not known if legacy systems also support fractional values - SWICago's lib
 
 ## Legacy Current Temperatures
 
-A couple packets report/use a special scale for "current temperature". Converting from this to degress Celsius can be done with the formula `8 + data * 0.5`. This temperature is constrained from 8.5 to 32 degrees Celsius.
+A couple packets report/use a special scale for "current temperature", otherwise known as "room temperature". Converting this to degrees Celsius can be done with the formula `10 + data`. Likewise, converting from degrees Celsius is `data - 10`. This temperature scale is constrained between 0x00 (10 degrees C) to 0x1F (41 degrees C). At present, no logic for fractional units has been detected.
 
-The special value 0x00 represents any temperature below 8.5 degrees Celsius, while the special value 0x31 represents any temperature greater than 32 degrees Celsius.
+The Kumo JavaScript file also notes a separate temperature scale called `room_temp`, which can be converted to Celsius with the formula `8 + data * 0.5`. This temperature is constrained from 8.5 to 32 degrees Celsius. The special value 0x00 represents any temperature below 8.5 degrees Celsius, while the special value 0x31 represents any temperature greater than 32 degrees Celsius. While the Kumo docs claim this is used in favor of the above scale, it is unclear why observations do not match this.
 
 ## Enhanced Temperatures
 
