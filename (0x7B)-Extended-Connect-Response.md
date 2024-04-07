@@ -8,9 +8,9 @@ A response to an extended connect request, as sent in a [[(0x5B) Extended Connec
 
 |Byte|Bitmask|Purpose|Notes|
 |----|-------|-------|-----|
-|7|0x01|???|Observed set.
+|7|0x01|???|Observed true
 |7|0x02|Heat Disabled (if true)|
-|7|0x04|???|Observed set.
+|7|0x04|???|Observed true
 |7|0x08|???|
 |7|0x10|Fan Bit A|
 |7|0x20|Vertical Vane support|
@@ -26,8 +26,12 @@ A response to an extended connect request, as sent in a [[(0x5B) Extended Connec
 |8|0x80|Supports dry temperature|
 |9|0x01|Has status display|
 |9|0x02|Fan Bit C
-|9|0x10|???
-|9|0x40|???
+|9|0x04|???|
+|9|0x08|???|
+|9|0x10|???|Observed true and false
+|9|0x20|???|
+|9|0x40|???|
+|9|0x80|???|Observed true
 |10|All|Minimum cool/dry temp setpoint|
 |11|All|Maximum cool/dry temp setpoint|
 |12|All|Minimum heating temp setpoint|
