@@ -31,6 +31,8 @@ A response to an extended connect request, as sent in a [[(0x5B) Extended Connec
 |14|All|Minimum auto temp setpoint|
 |15|All|Maximum auto temp setpoint|
 
+Bytes 10-15 appear to only be sent if the extended temperature range is supported by the unit.
+
 Sample Packets:
 
 ```
