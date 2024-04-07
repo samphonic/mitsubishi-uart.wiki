@@ -8,9 +8,9 @@ A response to an extended connect request, as sent in a [[(0x5B) Extended Connec
 
 |Byte|Bitmask|Purpose|Notes|
 |----|-------|-------|-----|
-|7|0x01|???|
+|7|0x01|???|Observed set.
 |7|0x02|Heat Disabled (if true)|
-|7|0x04|???|
+|7|0x04|???|Observed set.
 |7|0x08|???|
 |7|0x10|Fan Bit A|
 |7|0x20|Vertical Vane support|
