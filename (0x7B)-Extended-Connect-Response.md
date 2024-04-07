@@ -8,10 +8,14 @@ A response to an extended connect request, as sent in a [[(0x5B) Extended Connec
 
 |Byte|Bitmask|Purpose|Notes|
 |----|-------|-------|-----|
+|7|0x01|???|
 |7|0x02|Heat Disabled (if true)|
+|7|0x04|???|
+|7|0x08|???|
 |7|0x10|Fan Bit A|
 |7|0x20|Vertical Vane support|
 |7|0x40|Vane swing support|Seems to cover both vane types, if horizontal vane exists.|
+|7|0x80|???|
 |8|0x01|Dry function disabled (if true)|
 |8|0x02|Fan function disabled (if true)|
 |8|0x04|Has extended temperature range|Seems to determine if the A-scale is usable.|
