@@ -21,7 +21,7 @@ Packet information is very similar to [SetSettings](https://github.com/Sammy1Am/
 |7|Vertical Vane||||
 |8|Prohibit Flags||||
 |9|
-|10|Horizontal Vane|0x83 (?)||
+|10|Horizontal Vane|||Some units have bit 0x80 set. This bit's purpose is currently unknown.<br />Preliminary tests show that setting this bit is *not* required to update vane state.|
 |11|Target Temperature||||
 |12|
 |13|
