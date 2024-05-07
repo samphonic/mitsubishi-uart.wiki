@@ -42,6 +42,7 @@ This repository is far from the only one working on CN105 protocol hacking. The 
 * **[m000c400/Mitsubishi-CN105-Protocol-Decode](https://github.com/m000c400/Mitsubishi-CN105-Protocol-Decode)** - Reference for Ecodan/Hot Water Heat Pump Systems
     * Also has [a chat room](https://app.gitter.im/#/room/#Mitsubishi-CN105-Protocol-Decode_community:gitter.im) available.
     * Doesn't focus much on heaters (protocol identifier `0x027A`), but still helpful as a systems reference even if packets aren't applicable.
+* **[geoffdavis/esphome-mitsubishiheatpump](https://github.com/geoffdavis/esphome-mitsubishiheatpump)** - Another seminal library based off of SwiCago's work for ESPHome/HA.
 * **[akamali/mitsubishi_heatpump_emulator](https://github.com/akamali/mitsubishi_heatpump_emulator)** - A relatively feature-filled emulator for CN105 heat pumps; useful for debugging and contains some other interesting research.
 * **[akamali/mhk1_mqtt](https://github.com/akamali/mhk1_mqtt)** - Another ready-to-use library with support for MHK1 passthrough.
 * **[dlarrick/pykumo](https://github.com/dlarrick/pykumo)** - A library for interfacing with Kumo Cloud. Useful for data association purposes.
