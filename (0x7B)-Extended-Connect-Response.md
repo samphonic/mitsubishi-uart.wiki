@@ -26,12 +26,12 @@ A response to an extended connect request, as sent in a [[(0x5B) Extended Connec
 |8|0x80|Supports dry temperature|
 |9|0x01|Has status display|
 |9|0x02|Fan Bit C
-|9|0x04|???|
+|9|0x04|???|Observed true and false
 |9|0x08|???|
 |9|0x10|???|Observed true and false
-|9|0x20|???|
+|9|0x20|???|Observed true and false
 |9|0x40|???|
-|9|0x80|???|Observed true
+|9|0x80|???|Observed true and false
 |10|All|Minimum cool/dry temp setpoint|
 |11|All|Maximum cool/dry temp setpoint|
 |12|All|Minimum heating temp setpoint|
