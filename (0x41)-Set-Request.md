@@ -41,7 +41,7 @@ Sample Packets:
 |2|Dehumidify||
 |3|Cool||
 |7|Fan||
-|8|Auto|Chooses mode based on current temp and setpoint|
+|8|Auto|Chooses mode based on current temp and setpoint.<br/>Reported by i-see units.|
 |9|i-see Heat|Cannot be set|
 |10|i-see Dry|Cannot be set|
 |11|i-see Cool|Cannot be set|
